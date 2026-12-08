@@ -750,7 +750,9 @@ export function resolveTsdownBuildInvocation(
         : null;
   const tsdownArgs = [
     "--config-loader",
-    "unrun",
+    // Arena patch: unrun (oxc TS transform) fails on this toolchain, while
+    // tsdown's native loader handles the configs correctly.
+    "native",
     "--logLevel",
     logLevel,
     "--no-clean",

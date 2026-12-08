@@ -13,7 +13,15 @@ import { resolveTsxImport } from "./tsx-cli-shim.mjs";
 import { resolveWorkerDeployGeneratorInputs } from "./worker-deploy-build-plugin.mts";
 
 const sourceFilePattern = /\.(?:[cm]?[jt]sx?)$/u;
-const builtins = new Set([...builtinModules, ...builtinModules.map((name) => `node:${name}`)]);
+// Arena patch: this checkout builds on a Node 22 host, which does not report the
+// newer Node builtins that the compiled sources import. Treat them as builtins so
+// the declaration-input walker does not fail on them.
+const NEWER_NODE_BUILTINS = ["sqlite", "sqlite/promise", "test", "test/reporters", "quic", "sea", "os/constants"];
+const builtins = new Set([
+  ...builtinModules,
+  ...builtinModules.map((name) => `node:${name}`),
+  ...NEWER_NODE_BUILTINS.flatMap((name) => [name, `node:${name}`]),
+]);
 const portablePath = (root: string, file: string) => {
   const relative = path.relative(root, file);
   return relative === "" || (!relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative))
