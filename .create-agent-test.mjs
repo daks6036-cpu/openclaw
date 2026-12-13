@@ -76,7 +76,7 @@ ws.on("message", (data) => {
       type: "req",
       id: "2:create",
       method: "agents.create",
-      params: { agentId: "preview-bot", name: "Preview Bot", onboarding: true, locale: "en" },
+      params: { agentId: "scout", name: "Scout", onboarding: false, locale: "en" },
     });
     return;
   }
