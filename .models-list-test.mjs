@@ -40,7 +40,7 @@ ws.on("message", (data) => {
   if (msg.type === "res" && msg.id === "2:list") {
     if (!msg.ok) return finish(1, "LIST FAILED " + JSON.stringify(msg.error));
     const s = JSON.stringify(msg.payload);
-    for (const id of ["qwen3-0.6b", "tinyllama-1.1b-chat", "deepseek-chat", "gpt-4o-mini", "claude-3-5-sonnet-latest", "gemini-2.5-flash"]) console.log(id, s.includes(id) ? "PRESENT" : "MISSING");
+    for (const id of ["qwen3-0.6b", "tinyllama-1.1b-chat", "deepseek-chat", "llama-3.3-70b-versatile", "meta-llama/Llama-3.3-70B-Instruct-Turbo", "qwen/qwen-2.5-72b-instruct", "grok-3-mini", "llama3.2", "gpt-4o-mini", "claude-3-5-sonnet-latest", "gemini-2.5-flash"]) console.log(id, s.includes(id) ? "PRESENT" : "MISSING");
     return finish(0, "DONE");
   }
 });

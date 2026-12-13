@@ -178,12 +178,69 @@ main.connect-splash svg {
   }
 }
 
+/* ---------- v2: composer, send button, selection, skeletons ---------- */
+:root {
+  --navigation-selected-border: color-mix(in srgb, var(--primary) 65%, transparent);
+  --surface-selected-amount: 10%;
+}
+
+.agent-chat__composer-shell {
+  transition:
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+.agent-chat__composer-shell:focus-within {
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--border, transparent));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--primary) 40%, transparent),
+    0 10px 34px color-mix(in srgb, var(--primary) 14%, transparent);
+}
+
+.chat-send-btn {
+  transition:
+    transform 0.15s ease,
+    filter 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.chat-send-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--primary) 35%, transparent);
+}
+.chat-send-btn:active {
+  transform: translateY(0);
+}
+
+.skeleton {
+  background-image: linear-gradient(
+    100deg,
+    transparent 32%,
+    color-mix(in srgb, var(--primary) 16%, transparent) 50%,
+    transparent 68%
+  );
+  background-size: 200% 100%;
+  animation: oc-skel 1.5s ease-in-out infinite;
+}
+@keyframes oc-skel {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
 /* ---------- Motion preferences ---------- */
 @media (prefers-reduced-motion: reduce) {
   main.connect-splash::after,
   main.connect-splash svg,
-  .connect-splash__status {
+  .connect-splash__status,
+  .skeleton {
     animation: none !important;
+  }
+  .chat-send-btn:hover,
+  [class*="session-row"]:hover {
+    transform: none;
   }
   .oc-rv {
     opacity: 1 !important;
