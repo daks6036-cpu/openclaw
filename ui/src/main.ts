@@ -1,6 +1,10 @@
 import "./styles.css";
 import "./styles/settings-native-controls.css";
 import "./styles/checkbox.css";
+import { initScrollReveal } from "./lib/scroll-reveal.ts";
+
+// Scroll reveal only activates when CSS scroll-driven animations are absent.
+initScrollReveal();
 import { unsupportedControlUiBrowser } from "./app/boot-capabilities.ts";
 import { prepareApplicationStartup } from "./app/bootstrap-connection.ts";
 import { initializeControlUiDocumentHead } from "./app/control-ui-document-head.ts";

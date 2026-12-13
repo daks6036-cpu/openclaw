@@ -1,0 +1,211 @@
+/* ============================================================
+   Aurora — UI overhaul layer.
+   Palette refresh, scroll-driven motion, splash screen polish.
+   Loaded last so these rules win ties against earlier sheets.
+   ============================================================ */
+
+:root {
+  /* Deep blue-black canvas + indigo-violet accent. */
+  --bg: #0a0d13;
+  --bg-accent: #0f131c;
+  --bg-elevated: #151b29;
+  --bg-hover: #1b2233;
+  --bg-muted: #1b2233;
+  --card: #121826;
+  --popover: #161d2e;
+  --primary: #6e63ff;
+  --primary-active: #5a4fe0;
+}
+
+:root[data-theme-mode="light"] {
+  --bg: #f5f6fb;
+  --bg-accent: #eef0f8;
+  --bg-elevated: #ffffff;
+  --bg-hover: #e9ebf5;
+  --bg-muted: #e9ebf5;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --primary: #5b4fe0;
+  --primary-active: #4c41cc;
+}
+
+:root {
+  --oc-aurora-glow: color-mix(in srgb, var(--primary) 16%, transparent);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 45%, transparent);
+  color: var(--text-strong, #fff);
+}
+
+/* ---------- Scrollbars ---------- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--text) 24%, transparent) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--text) 22%, transparent);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--primary) 55%, transparent);
+  background-clip: content-box;
+}
+
+/* ---------- Splash / loading screen ---------- */
+main.connect-splash {
+  background:
+    radial-gradient(1100px 540px at 50% -5%, var(--oc-aurora-glow), transparent 62%),
+    radial-gradient(900px 520px at 88% 105%, color-mix(in srgb, var(--primary) 9%, transparent), transparent 55%),
+    var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+main.connect-splash::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    color-mix(in srgb, var(--primary) 5%, transparent) 50%,
+    transparent 100%
+  );
+  background-size: 100% 220%;
+  animation: oc-splash-sweep 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+main.connect-splash > * {
+  position: relative;
+  z-index: 1;
+}
+main.connect-splash svg {
+  animation: oc-breathe 2.6s ease-in-out infinite;
+  filter: drop-shadow(0 0 18px var(--oc-aurora-glow));
+}
+.connect-splash__status {
+  background: linear-gradient(
+    90deg,
+    var(--muted) 20%,
+    color-mix(in srgb, var(--primary) 75%, var(--muted)) 50%,
+    var(--muted) 80%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  animation: oc-shimmer 1.6s linear infinite;
+  letter-spacing: 0.02em;
+}
+
+@keyframes oc-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.035);
+    opacity: 0.92;
+  }
+}
+@keyframes oc-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+@keyframes oc-splash-sweep {
+  0% {
+    background-position: 0 -60%;
+  }
+  50% {
+    background-position: 0 60%;
+  }
+  100% {
+    background-position: 0 -60%;
+  }
+}
+
+/* ---------- Scroll-driven reveals (native, Chrome/Edge 115+) ---------- */
+@supports (animation-timeline: view()) {
+  .chat-bubble,
+  [class*="session-row"],
+  [class*="cron-row"],
+  [class*="approval-row"],
+  [class*="settings-section"],
+  [class*="plugin-row"] {
+    animation: oc-rise linear both;
+    animation-timeline: view();
+    animation-range: entry 4% cover 20%;
+  }
+}
+
+@keyframes oc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Fallback reveals (JS-driven, only when view() unsupported) ---------- */
+@supports not (animation-timeline: view()) {
+  .oc-rv {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.5s ease,
+      transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .oc-rv.oc-rv-in {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Motion preferences ---------- */
+@media (prefers-reduced-motion: reduce) {
+  main.connect-splash::after,
+  main.connect-splash svg,
+  .connect-splash__status {
+    animation: none !important;
+  }
+  .oc-rv {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- Interaction polish ---------- */
+[class*="session-row"] {
+  transition:
+    background 0.16s ease,
+    transform 0.16s ease;
+}
+[class*="session-row"]:hover {
+  transform: translateX(2px);
+}
+.chat-bubble {
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+img {
+  transition: opacity 0.35s ease;
+}

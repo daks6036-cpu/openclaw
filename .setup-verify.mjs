@@ -60,7 +60,7 @@ ws.on("message", (data) => {
         caps: [],
         commands: [],
         permissions: {},
-        auth: {},
+        auth: { password: "openclaw2026" },
         locale: "en",
         device: { id: deviceId, publicKey: publicKeyB64, signature, signedAt, nonce },
       },
@@ -88,7 +88,7 @@ ws.on("message", (data) => {
       type: "req",
       id: "3:chat",
       method: "openclaw.chat",
-      params: { sessionId: "probe-e2e-4", message: "Reply with the single word OK, then in one short sentence say who you are." },
+      params: { sessionId: "probe-e2e-11", message: "Reply with the single word OK, then in one short sentence say who you are." },
     });
     return;
   }
