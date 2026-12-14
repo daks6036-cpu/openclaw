@@ -14,8 +14,8 @@ const enSessionNavigation = {
       openOriginal: "Open original",
       originalUnavailable:
         "Open original requires a supported paired node, approved link command, and a configured Control UI address. Outbound Gateway sources do not support it.",
-      openInOpenClaw: "Open in OpenClaw",
-      importToOpenClaw: "Import to OpenClaw",
+      openInOpenClaw: "Open in Halo",
+      importToOpenClaw: "Import to Halo",
       importComplete: "Imported {count} chat items.",
       importUnchanged: "The imported chat is up to date.",
       importIncomplete: "Imported {count} chat items. Older history exceeded the import limit.",

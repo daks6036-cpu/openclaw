@@ -34,7 +34,7 @@ export type MemberDevice = {
   runs: MemberRun[];
 };
 
-/** One member of the claw. Name and email are reported by OpenClaw ID; display only. */
+/** One member of the claw. Name and email are reported by Halo ID; display only. */
 export type Member = {
   accountId: string;
   role: string;
@@ -51,7 +51,7 @@ export type Member = {
 /** What an accepted removal cut (`openclawId.authority` submit result `removal`). */
 export type RemovalSummary = { devices: number; connectionsClosed: number; runsCancelled: number };
 
-/** A local personal profile with no OpenClaw ID linked yet. */
+/** A local personal profile with no Halo ID linked yet. */
 export type ExistingProfile = { id: string; displayName: string | null };
 
 /** Owner-only accepted recovery-kit use, independent of current member/device membership. */
@@ -83,7 +83,7 @@ export type Invite = {
     peerKey: string;
     requestedAt: number;
     decideBy: number;
-    /** Reported by OpenClaw ID; display only. */
+    /** Reported by Halo ID; display only. */
     reported: { email: string | null; displayName: string | null; locationHint: string | null };
     /** The requesting app's device name and platform, when it reports them. */
     device?: { label: string; platform: string };

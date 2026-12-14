@@ -31,7 +31,7 @@ const enDesktop = {
     sourceUnavailable: "This desktop is unavailable. Try again when the device is ready.",
     hostDesktopOff:
       "Desktop access isn’t enabled on this computer. This panel shares this computer’s screen, not the device running your browser.",
-    hostDesktopEnableHint: "Enable desktop access to view and control this computer in OpenClaw.",
+    hostDesktopEnableHint: "Enable desktop access to view and control this computer in Halo.",
     hostScreenSharingSetupHint:
       "On this Mac, open System Settings → General → Sharing. Turn on Screen Sharing, or allow this computer’s account to Observe and Control in Remote Management, then check again.",
     hostDesktopServerSetupHint:

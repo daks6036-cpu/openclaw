@@ -42,7 +42,7 @@ const enTerminal = {
     startCancelled: en.terminal.startCancelled,
     connecting: "Connecting to session…",
     connectionTimedOut: "Session did not connect within 30 seconds.",
-    refreshRequired: "OpenClaw updated. Reload this page to continue the terminal action.",
+    refreshRequired: "Halo updated. Reload this page to continue the terminal action.",
     tabLabel: "shell {n}",
     tabHint: "{agent} · {cwd}",
     agentOwnedBadge: "agent",

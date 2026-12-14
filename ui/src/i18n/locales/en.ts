@@ -353,7 +353,7 @@ type EnglishCatalog = TranslationMap & {
 const startupEnglish = {
   runtimeErrors: {
     socketInsecure:
-      "Browser refused the Gateway WebSocket for security reasons. Use wss:// when OpenClaw is served over HTTPS/Tailscale Serve, or open it on loopback at http://127.0.0.1:18789.",
+      "Browser refused the Gateway WebSocket for security reasons. Use wss:// when Halo is served over HTTPS/Tailscale Serve, or open it on loopback at http://127.0.0.1:18789.",
     socketRefused:
       "Browser refused the Gateway WebSocket for security reasons. Check the Gateway WebSocket URL and browser security policy.",
     socketCreateFailed:
@@ -582,8 +582,8 @@ const startupEnglish = {
     follow: "Follow",
     dismissForever: "Dismiss and don't show again",
     dismissFailed: "Invitation dismissed, but your preference couldn't be saved.",
-    joinPlatform: "Join the OpenClaw community on {platform}",
-    followPlatform: "Follow OpenClaw on {platform}",
+    joinPlatform: "Join the Halo community on {platform}",
+    followPlatform: "Follow Halo on {platform}",
   },
   updates: {
     campaign: {
@@ -607,14 +607,14 @@ const startupEnglish = {
     channel: {},
     installKind: {},
     page: {},
-    error: "Couldn’t update OpenClaw. {error}",
+    error: "Couldn’t update Halo. {error}",
     checkError: "Couldn’t check for updates. {error}",
     status: "Update {status}: {reason}. {guidance}",
     outcomeUnknown:
-      "Couldn’t confirm the update outcome. Run `openclaw triage` on the computer running OpenClaw and inspect the result before retrying.",
+      "Couldn’t confirm the update outcome. Run `openclaw triage` on the computer running Halo and inspect the result before retrying.",
     triage: {
       hostHint:
-        "If Ask OpenClaw is unavailable, run `openclaw triage` on the computer running OpenClaw to open a local coding agent for diagnosis and repair. Diagnose the cause before retrying.",
+        "If Ask Halo is unavailable, run `openclaw triage` on the computer running Halo to open a local coding agent for diagnosis and repair. Diagnose the cause before retrying.",
     },
     report: {},
     failureReasons: {
@@ -623,7 +623,7 @@ const startupEnglish = {
       notGitInstall:
         "Not a git checkout. Run `openclaw update` from the CLI for a global reinstall.",
       notOpenclawRoot:
-        "Run the update from an OpenClaw checkout or use the CLI global reinstall path.",
+        "Run the update from an Halo checkout or use the CLI global reinstall path.",
       depsInstallFailed: "Couldn’t install dependencies. Fix the install error and retry.",
       buildFailed: "Couldn’t build the update. Fix the build error and retry.",
       buildDirty:
@@ -636,7 +636,7 @@ const startupEnglish = {
       restartUnavailable:
         "This global install cannot be safely replaced while restarts are disabled and no supervisor is present.",
       externalSupervisorUpdateRequired:
-        "This Gateway is managed by an external supervisor. Use your server or deployment's update workflow to update OpenClaw and restart the Gateway. The OpenClaw app and `openclaw update` cannot update this installation. No package changes or Gateway restart were attempted.",
+        "This Gateway is managed by an external supervisor. Use your server or deployment's update workflow to update Halo and restart the Gateway. The Halo app and `openclaw update` cannot update this installation. No package changes or Gateway restart were attempted.",
       restartUnhealthy:
         "The replacement process never became healthy. The previous process stayed up so you can recover.",
       restartRevisionMismatch:
@@ -920,7 +920,7 @@ const startupEnglish = {
     back: "Back",
     forward: "Forward",
     settings: "Settings",
-    askOpenClaw: "Ask OpenClaw",
+    askHalo: "Ask Halo",
     askBrand: "Ask {brand}",
     settingsGroupPreferences: "Preferences",
     settingsGroupDevice: "This Mac",
@@ -1036,7 +1036,7 @@ const startupEnglish = {
     cloudWorkers: "Cloud environments",
     chat: "Chat",
     dashboards: "Dashboards",
-    custodian: "OpenClaw",
+    custodian: "Halo",
     profile: "Profile",
     communications: "Communications",
     appearance: "Appearance",
@@ -1323,19 +1323,19 @@ const startupEnglish = {
     suspended: "Suspended",
     retryNow: "Retry now",
     workspace: {
-      header: "OpenClaw",
+      header: "Halo",
       tryAgain: "Try again",
       reloadAction: "Reload",
       connecting: {
-        title: "Connecting to OpenClaw",
+        title: "Connecting to Halo",
         description: "Your workspace opens as soon as the Gateway answers.",
       },
       starting: {
-        title: "OpenClaw is starting",
+        title: "Halo is starting",
         description: "Hang on while the Gateway gets ready.",
       },
       restarting: {
-        title: "OpenClaw is restarting",
+        title: "Halo is restarting",
         description: "Back in a moment. Your drafts are safe.",
       },
       reconnecting: {
@@ -1343,11 +1343,11 @@ const startupEnglish = {
         description: "No answer from the Gateway yet. We’ll keep trying.",
       },
       pausing: {
-        title: "OpenClaw is pausing",
+        title: "Halo is pausing",
         description: "Finishing what it was doing first.",
       },
       paused: {
-        title: "OpenClaw is paused",
+        title: "Halo is paused",
         description: "Your workspace opens when it resumes.",
       },
       restoring: {
@@ -1359,7 +1359,7 @@ const startupEnglish = {
         description: "Check that it’s running, then try again.",
       },
       reload: {
-        title: "OpenClaw was updated",
+        title: "Halo was updated",
         description: "Reload to get the latest version.",
       },
     },
@@ -1500,7 +1500,7 @@ const startupEnglish = {
     agentDatabaseWarming: "This agent is still starting. Retry in a moment.",
     historyRequestTimedOut: "Couldn’t load the conversation in time. Try again.",
     historySessionChanged:
-      "This session changed before OpenClaw could finish checking for updates. Try again.",
+      "This session changed before Halo could finish checking for updates. Try again.",
     clawhub: {},
     modelAccounts: {
       section: "Account",
@@ -1526,7 +1526,7 @@ const startupEnglish = {
       tryAgain: "Try again",
       startNewSession: "Start a new session",
       harnessUpdatePrompt:
-        "My last message in another session failed with this error:\n\n{summary}\n\nDo the update it asks for on this machine, confirm the installed version, and tell me if I still need to restart the OpenClaw Gateway.",
+        "My last message in another session failed with this error:\n\n{summary}\n\nDo the update it asks for on this machine, confirm the installed version, and tell me if I still need to restart the Halo Gateway.",
       continuePrompt:
         "Continue from where you stopped. Check which actions already completed before retrying anything.",
     },

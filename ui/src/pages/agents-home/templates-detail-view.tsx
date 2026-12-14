@@ -349,7 +349,7 @@ export function TemplatesDetailView(props: { view: TemplatesCatalogViewProps }) 
                 rail
                 identity={renderPublisherIdentity({
                   // The handle names the publisher; a display name only when it says more.
-                  name: publisher().ownerHandle === "openclaw" ? "OpenClaw" : undefined,
+                  name: publisher().ownerHandle === "openclaw" ? "Halo" : undefined,
                   handle: `@${publisher().ownerHandle}`,
                   official: publisher().official,
                 })}

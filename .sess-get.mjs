@@ -17,7 +17,7 @@ ws.on("message",(d)=>{let m;try{m=JSON.parse(d.toString())}catch{return}
  if(m.type==="res"&&pending.has(m.id)){const{res,rej}=pending.get(m.id);pending.delete(m.id);m.ok?res(m.payload):rej(new Error(JSON.stringify(m.error)))}});
 ws.on("open",async()=>{try{
  await new Promise((res,rej)=>{const h=(d)=>{let m;try{m=JSON.parse(d.toString())}catch{return}if(m.type==="res"&&m.id==="1:connect"){ws.off("message",h);m.ok?res():rej(new Error(JSON.stringify(m.error)))}};ws.on("message",h)});
- const r = await call("sessions.get",{key:"agent:main:dashboard:007f2cac-9d3c-4f5e-b452-2cc7fa35805a"});
+ const r = await call("sessions.get",{key:"agent:main:dashboard:664ff991-ba46-4724-82cd-d0868f916749"});
  console.log(JSON.stringify(r).slice(0,2000));
  ws.close(); setTimeout(()=>process.exit(0),200);
 }catch(e){console.log("ERR",String(e).slice(0,300));process.exit(1)}});

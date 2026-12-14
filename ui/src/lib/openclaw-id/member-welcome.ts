@@ -1,6 +1,6 @@
 import type { UsersPrefsGetResult } from "../../../../packages/gateway-protocol/src/schema/users.ts";
 // A member's first arrival over the tunnel: they land on a new session, and the page asks who
-// they are before it offers a composer. The Gateway names a member from their OpenClaw ID
+// they are before it offers a composer. The Gateway names a member from their Halo ID
 // email until they choose a name: its local part, or the whole address when an invite from
 // a mention named their profile. A chosen name ends it, and so does their answer, which is
 // kept with their Gateway profile so a name taken from the email is not asked about again

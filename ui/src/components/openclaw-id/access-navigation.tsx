@@ -5,7 +5,7 @@ import { useApplication } from "../../lib/reactive/context.ts";
 import type { AppSidebarRenderHost } from "../app-sidebar-render.tsx";
 
 /**
- * The Users section's Remote access entry, for owners and members while OpenClaw ID is on.
+ * The Users section's Remote access entry, for owners and members while Halo ID is on.
  * The Gateway decides both; each connection asks again.
  */
 export function OpenClawIdAccessNavigation(props: { host: AppSidebarRenderHost }) {

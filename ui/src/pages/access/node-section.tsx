@@ -115,8 +115,8 @@ export function NodeSection(props: {
       </div>
       <Show when={!props.onlyInvite}>
         <p class="ocid-access__hint">
-          Computers connected through OpenClaw ID. Removing only their pairing in Devices makes the
-          next pairing manual; it does not remove OpenClaw ID access.
+          Computers connected through Halo ID. Removing only their pairing in Devices makes the
+          next pairing manual; it does not remove Halo ID access.
         </p>
       </Show>
       <ul class="ocid-access__list">

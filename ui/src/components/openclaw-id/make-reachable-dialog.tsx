@@ -155,7 +155,7 @@ const DEFAULT_CLAW_NAME = "claw";
  * linking steps run in view: signing with the owner key, pinning it on the
  * claw, registration (possession proof and address reservation) and the relay
  * connection. Only signed statements reach the Gateway. Resolves true once linked.
- * When the Control UI is signed in to OpenClaw ID, the link code comes from the
+ * When the Control UI is signed in to Halo ID, the link code comes from the
  * account; otherwise (or if that fails) the owner pastes one. With `linkProfile` (an admin
  * on a personal sign-in), the commit also links that account to the admin's profile; if the
  * Gateway does not, a note under the steps says so, offers Link your profile when a fresh

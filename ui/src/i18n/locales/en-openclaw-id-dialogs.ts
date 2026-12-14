@@ -1,7 +1,7 @@
 import type { TranslationMap } from "../lib/types.ts";
 import { en } from "./en.ts";
 
-// Strings of the OpenClaw ID dialogs (Make reachable, Signed-in devices, device sign-in) and the
+// Strings of the Halo ID dialogs (Make reachable, Signed-in devices, device sign-in) and the
 // member welcome. They load with those views, not with the sidebar, and merge into the
 // openclawId namespace.
 const enOpenClawIdDialogs = {
@@ -26,7 +26,7 @@ const enOpenClawIdDialogs = {
       "Could not confirm the approval. In Access, check {member}’s device list. If this browser has access, use Remove before starting a new request.",
     approvalMemberDevices: "Member devices in Access",
     approvalMemberCode: "Enter the code the member reads to you",
-    approvalReportedLocation: "Location reported by OpenClaw ID: {location}",
+    approvalReportedLocation: "Location reported by Halo ID: {location}",
     approvalApprove: "The numbers match",
     approvalEmpty:
       "No new devices are waiting for approval. Start “Approve from another device” on the new device.",
@@ -85,7 +85,7 @@ const enOpenClawIdDialogs = {
     downloadKit: "Download as text file",
     printKit: "Print or save as PDF",
     kitAccount: "Account",
-    kitAccountFallback: "OpenClaw recovery kit · {name}",
+    kitAccountFallback: "Halo recovery kit · {name}",
     kitRecoveryCode: "Recovery code",
     kitShowCode: "Show",
     kitHideCode: "Hide",
@@ -102,11 +102,11 @@ const enOpenClawIdDialogs = {
     step_reserve: "Setting up {host}",
     step_relay: "Connecting {name}",
     stepRelayOffline: "Remote access is not connected yet. This claw will keep trying.",
-    stepProfileNotLinked: "Your OpenClaw ID isn't linked to your profile yet.",
+    stepProfileNotLinked: "Your Halo ID isn't linked to your profile yet.",
     stepProfileLinkSteps:
-      "Your OpenClaw ID isn't linked to your profile yet. It links on its own only when OpenClaw ID has verified its email and it's the email you signed in with. To link it, open Remote access in an approved owner browser, choose Invite someone, enter this OpenClaw ID's email, pick your profile under Existing person on this claw, set Role to the role you have now and choose Create invite link. Open that invite link and sign in with this OpenClaw ID. Then choose Approve on the request in People in the owner browser.",
+      "Your Halo ID isn't linked to your profile yet. It links on its own only when Halo ID has verified its email and it's the email you signed in with. To link it, open Remote access in an approved owner browser, choose Invite someone, enter this Halo ID's email, pick your profile under Existing person on this claw, set Role to the role you have now and choose Create invite link. Open that invite link and sign in with this Halo ID. Then choose Approve on the request in People in the owner browser.",
     profileLinkSignIn:
-      "Your OpenClaw ID isn't linked to your profile yet. Sign in again to link it.",
+      "Your Halo ID isn't linked to your profile yet. Sign in again to link it.",
     linkProfile: "Link your profile",
     doneBody: "Your claw address is https://{host}. Keep your recovery kit safe.",
     publicationPending: "Setup is still in progress.",
@@ -132,14 +132,14 @@ const enOpenClawIdDialogs = {
     moveKeysWrongKit:
       "This recovery kit is for another claw (owner key {fp}). Use the kit made for {host}.",
     moveKeysUnverifiable:
-      "The keys OpenClaw ID lists for this claw don't match your recovery kit, so nothing was signed. Ask OpenClaw ID support for help.",
+      "The keys Halo ID lists for this claw don't match your recovery kit, so nothing was signed. Ask Halo ID support for help.",
     moveKeysUnavailable:
-      "Could not check the keys OpenClaw ID lists for this claw. Try again shortly.",
+      "Could not check the keys Halo ID lists for this claw. Try again shortly.",
     moveKeysBadKit: "That isn't a recovery code. Check it and try again.",
     moveKeysDone: "This claw now uses new keys.",
     moveKeysFollowUpFailed:
       "Follow-up setup failed. Run {command} to check remote access. Do not move to new keys again.",
-    unlinkTitle: "Unlink {host} from OpenClaw ID?",
+    unlinkTitle: "Unlink {host} from Halo ID?",
     unlinkLoading: "Checking who has access…",
     unlinkLosesAccess:
       "{people} and {devices} lose access now. Every member is removed; linking again starts with no one.",
@@ -153,24 +153,24 @@ const enOpenClawIdDialogs = {
     unlinkLocalStays:
       "Conversations and everything else on this computer stay. You can link it again later as a new claw.",
     unlinkConfirm: "Unlink",
-    unlinkDone: "{host} is unlinked from OpenClaw ID.",
-    unlinkLocalOnly: "OpenClaw ID never registered this claw, so it had no address to retire.",
+    unlinkDone: "{host} is unlinked from Halo ID.",
+    unlinkLocalOnly: "Halo ID never registered this claw, so it had no address to retire.",
     unlinkPending:
-      "OpenClaw ID couldn't be reached. This computer sends the unlink as soon as it can.",
+      "Halo ID couldn't be reached. This computer sends the unlink as soon as it can.",
     unlinkRefused:
-      "OpenClaw ID refused the unlink, so the address may still be listed. This computer no longer lets anyone in through it.",
+      "Halo ID refused the unlink, so the address may still be listed. This computer no longer lets anyone in through it.",
     unlinkFollowUpFailed:
       "The claw is unlinked. Restart the Gateway to finish closing remote sessions.",
     regenExpiry: "End this device's owner access after (days)",
     regenExpiryHint: "Leave empty for no expiry.",
-    deviceSignInTitle: "Sign in with OpenClaw ID",
-    deviceSignInBody: "Open OpenClaw ID, sign in, and confirm this code:",
-    deviceSignInOpen: "Open OpenClaw ID",
+    deviceSignInTitle: "Sign in with Halo ID",
+    deviceSignInBody: "Open Halo ID, sign in, and confirm this code:",
+    deviceSignInOpen: "Open Halo ID",
     deviceSignInWaiting: "Waiting for you to confirm…",
   },
 } satisfies TranslationMap;
 
-/** Registers the OpenClaw ID dialog strings. */
+/** Registers the Halo ID dialog strings. */
 export const registerOpenClawIdDialogsEnglish = Object.assign(
   () => Object.assign(en.openclawId, enOpenClawIdDialogs.openclawId),
   { catalog: enOpenClawIdDialogs },

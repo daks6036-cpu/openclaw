@@ -76,14 +76,14 @@
       "kind": "html-attribute",
       "name": "aria-label",
       "path": "ui/src/components/app-topbar-solid.tsx",
-      "text": "OpenClaw"
+      "text": "Halo"
     },
     {
       "count": 1,
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/components/app-topbar-solid.tsx",
-      "text": "OpenClaw"
+      "text": "Halo"
     },
     {
       "count": 1,
@@ -251,7 +251,7 @@
       "kind": "html-attribute",
       "name": "title",
       "path": "ui/src/lib/openclaw-id/kit-export.ts",
-      "text": "OpenClaw Recovery Kit"
+      "text": "Halo Recovery Kit"
     },
     {
       "count": 1,
@@ -454,7 +454,7 @@
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/node-dialog.tsx",
-      "text": "Already have OpenClaw installed?"
+      "text": "Already have Halo installed?"
     },
     {
       "count": 1,
@@ -496,14 +496,14 @@
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/node-dialog.tsx",
-      "text": "Configure the OpenClaw ID Discovery address on the Gateway to get a command."
+      "text": "Configure the Halo ID Discovery address on the Gateway to get a command."
     },
     {
       "count": 1,
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/node-dialog.tsx",
-      "text": "Connect a computer through OpenClaw ID. No Gateway token or Tailscale is needed."
+      "text": "Connect a computer through Halo ID. No Gateway token or Tailscale is needed."
     },
     {
       "count": 1,
@@ -692,7 +692,7 @@
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/node-section.tsx",
-      "text": "Computers connected through OpenClaw ID. Removing only their pairing in Devices makes the next pairing manual; it does not remove OpenClaw ID access."
+      "text": "Computers connected through Halo ID. Removing only their pairing in Devices makes the next pairing manual; it does not remove Halo ID access."
     },
     {
       "count": 1,
@@ -811,7 +811,7 @@
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/people-page.tsx",
-      "text": "OpenClaw ID is off. Turn it on in Settings → Labs, then sign in from the account menu."
+      "text": "Halo ID is off. Turn it on in Settings → Labs, then sign in from the account menu."
     },
     {
       "count": 1,
@@ -846,7 +846,7 @@
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/people-page.tsx",
-      "text": "Who can reach this claw from other devices through OpenClaw ID. Devices paired with this Gateway are in Settings → Devices."
+      "text": "Who can reach this claw from other devices through Halo ID. Devices paired with this Gateway are in Settings → Devices."
     },
     {
       "count": 1,
@@ -937,7 +937,7 @@
       "kind": "html-text",
       "name": "text",
       "path": "ui/src/pages/access/people-sections.tsx",
-      "text": "OpenClaw ID provided this email and approximate location. Device details are unavailable."
+      "text": "Halo ID provided this email and approximate location. Device details are unavailable."
     },
     {
       "count": 1,

@@ -97,7 +97,7 @@ const enRoles = {
     toolsDefault: "Default tools",
     toolsCustom: "Only these tools",
     toolsDefaultHint:
-      "Every default participant tool, including defaults added by later OpenClaw versions.",
+      "Every default participant tool, including defaults added by later Halo versions.",
     toolsCustomHint: "Exactly the tools you tick. Later defaults won’t be added.",
     toolsLockedHint:
       "Tools that act as the agent or owner, such as sending channel messages, changing Gateway settings or reaching other sessions, are never available to someone invited into a session.",

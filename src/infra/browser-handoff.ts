@@ -138,7 +138,7 @@ export async function openUrlPrivately(
         "<body>",
         `<div class="shell"><div class="content"><header class="topbar">${openClawWordmarkTextSvg}</header>`,
         '<main><div class="body">',
-        `<h1>${renderOpenClawMascot("openclaw-handoff-mascot-shell")}Opening OpenClaw</h1>`,
+        `<h1>${renderOpenClawMascot("openclaw-handoff-mascot-shell")}Opening Halo</h1>`,
         `<p>If nothing happens, <a href="${href}">continue to OpenClaw</a>.</p>`,
         "</div></main></div></div>",
         `<script>location.replace(${JSON.stringify(normalizedTargetUrl).replaceAll("<", "\\u003c")});</script>`,

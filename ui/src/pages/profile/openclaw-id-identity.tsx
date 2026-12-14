@@ -1,5 +1,5 @@
-// Settings → Profile → Identity: this profile's OpenClaw ID link (OCF-510). Shown while the
-// OpenClaw ID Labs switch is on; Link runs only on a connection with a verified personal
+// Settings → Profile → Identity: this profile's Halo ID link (OCF-510). Shown while the
+// Halo ID Labs switch is on; Link runs only on a connection with a verified personal
 // sign-in. Anyone holding a device code can approve it, so the Gateway links a first account
 // only when its verified email is this sign-in's own email; otherwise an owner invites the
 // account to this profile and approves it in People. Owner devices of a linked account then

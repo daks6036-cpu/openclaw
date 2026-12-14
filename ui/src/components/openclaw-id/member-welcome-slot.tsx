@@ -1,4 +1,4 @@
-// A newly invited OpenClaw ID member is asked who they are wherever a composer would be: the
+// A newly invited Halo ID member is asked who they are wherever a composer would be: the
 // new-session page and the chat page. Until they answer or skip, neither offers a composer.
 import type { JSX } from "@solidjs/web";
 import { createMemo, lazy, Loading, Show } from "solid-js";

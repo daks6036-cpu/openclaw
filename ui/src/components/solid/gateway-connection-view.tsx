@@ -3,15 +3,6 @@ import { For, Show } from "solid-js";
 import type { GatewayStatus } from "../../lib/gateway-status.ts";
 import { t } from "../../lib/reactive/i18n.ts";
 
-const wordmarkDarkText = new URL(
-  "../../assets/brand/openclaw-horizontal-dark-text.svg",
-  import.meta.url,
-).href;
-const wordmarkLightText = new URL(
-  "../../assets/brand/openclaw-horizontal-light-text.svg",
-  import.meta.url,
-).href;
-
 /** Cold connections use the real shell; presented conversations retain their own feedback. */
 export function GatewayConnectionView(props: {
   kind: GatewayStatus;
@@ -76,46 +67,19 @@ export function GatewayConnectionView(props: {
   );
 }
 
-/** The OpenClaw mascot from the brand wordmark, split so its claws, eyes and lids can move. */
+/** The Halo brand mark: a luminous ring with orbiting sparks. */
 export function GatewayMascot(props: { pose: "busy" | "error" | "updated" | "rest" }): JSX.Element {
   return (
     <span class="gateway-mascot mount-fallback__mascot" data-pose={props.pose} aria-hidden="true">
       <span class="gateway-mascot__ground mount-fallback__mascot-ground" />
       <svg class="gateway-mascot__figure mount-fallback__mascot-figure" viewBox="-2 2 124 112">
-        <defs>
-          <linearGradient id="gateway-mascot-shell" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#ff4d4d" />
-            <stop offset="100%" stop-color="#991b1b" />
-          </linearGradient>
-        </defs>
-        <g fill="none" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round">
-          <path d="M45 15 Q35 5 30 8" />
-          <path d="M75 15 Q85 5 90 8" />
-        </g>
-        <g class="gateway-mascot__claw gateway-mascot__claw--left mount-fallback__mascot-claw-left">
-          <path
-            d="M20 45 C5 40 0 50 5 60 C10 70 20 65 25 55 C28 48 25 45 20 45Z"
-            fill="url(#gateway-mascot-shell)"
-          />
-        </g>
-        <g class="gateway-mascot__claw gateway-mascot__claw--right mount-fallback__mascot-claw-right">
-          <path
-            d="M100 45 C115 40 120 50 115 60 C110 70 100 65 95 55 C92 48 95 45 100 45Z"
-            fill="url(#gateway-mascot-shell)"
-          />
-        </g>
-        <path
-          d="M60 10 C30 10 15 35 15 55 C15 75 30 95 45 100 L45 110 L55 110 L55 100 C55 100 60 102 65 100 L65 110 L75 110 L75 100 C90 95 105 75 105 55 C105 35 90 10 60 10Z"
-          fill="url(#gateway-mascot-shell)"
-        />
-        <g class="gateway-mascot__eyes mount-fallback__mascot-eyes">
-          <g class="gateway-mascot__lids mount-fallback__mascot-lids">
-            <circle cx="45" cy="35" r="6" fill="#181A1F" />
-            <circle cx="75" cy="35" r="6" fill="#181A1F" />
-            <circle cx="46" cy="34" r="2.5" fill="#DDE2E9" opacity="0.82" />
-            <circle cx="76" cy="34" r="2.5" fill="#DDE2E9" opacity="0.82" />
-          </g>
-        </g>
+        <path fill-rule="evenodd" fill="currentColor" d="M16,58 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0 Z M26,58 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/>
+        <circle cx="60" cy="14" r="9" fill="currentColor">
+          <animateTransform attributeName="transform" type="rotate" from="0 60 58" to="360 60 58" dur="7s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="60" cy="102" r="6" fill="currentColor" opacity="0.7">
+          <animateTransform attributeName="transform" type="rotate" from="360 60 58" to="0 60 58" dur="11s" repeatCount="indefinite"/>
+        </circle>
       </svg>
     </span>
   );
@@ -145,8 +109,12 @@ export function GatewaySidebarSkeleton(): JSX.Element {
   return (
     <div class="sidebar-connection-skeleton" aria-hidden="true">
       <span class="sidebar-connection-skeleton__brand">
-        <img class="sidebar-connection-skeleton__brand-light" src={wordmarkDarkText} alt="" />
-        <img class="sidebar-connection-skeleton__brand-dark" src={wordmarkLightText} alt="" />
+        <span class="brand-halo brand-halo--sm" aria-hidden="true">
+          <span class="brand-halo__ring" />
+          <span class="brand-halo__orbit">
+            <i class="brand-halo__spark" />
+          </span>
+        </span>
       </span>
       <div class="sidebar-connection-skeleton__rows">
         <For each={[0, 1, 2, 3]}>

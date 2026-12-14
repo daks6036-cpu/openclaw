@@ -33,14 +33,14 @@ const enLabs = {
         "Try speech bubbles with compact tool activity. Home uses bubbles by default while enabled; each browser keeps its explicit conversation choices. Disabling this lab restores the standard view without clearing those choices.",
     },
     hostDesktop: {
-      title: "Desktop on the computer running OpenClaw",
+      title: "Desktop on the computer running Halo",
       description:
-        "Watch and control the computer running OpenClaw from the Desktop panel through its existing VNC or Screen Sharing server.",
+        "Watch and control the computer running Halo from the Desktop panel through its existing VNC or Screen Sharing server.",
     },
     openclawId: {
-      title: "OpenClaw ID remote access",
+      title: "Halo ID remote access",
       description:
-        "Open this claw from your other devices and invite people. To get started, sign in from the account menu and choose Turn on remote access. Manage who has access on the Access page. While off, this feature does not contact OpenClaw ID.",
+        "Open this claw from your other devices and invite people. To get started, sign in from the account menu and choose Turn on remote access. Manage who has access on the Access page. While off, this feature does not contact Halo ID.",
     },
     workerDesktop: {
       title: "Cloud device desktop",

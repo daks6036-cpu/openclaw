@@ -1,5 +1,5 @@
 import "../../styles/exec-approval-card.css";
-// "Unlink from OpenClaw ID" from the account menu, on the computer that runs the claw. The
+// "Unlink from Halo ID" from the account menu, on the computer that runs the claw. The
 // warning shows the Gateway's live counts of the people and devices that lose access, that the
 // address stops working at once and that the name is retired for good, before anything happens.
 import { createSignal, onSettled, Show } from "solid-js";

@@ -12,7 +12,7 @@ import { listen } from "../lib/reactive/listener.ts";
 
 declare global {
   /**
-   * Transport installed by an embedding loader (the OpenClaw ID claw loader's
+   * Transport installed by an embedding loader (the Halo ID claw loader's
    * /_loader/inject.js). It returns a WebSocket-compatible socket for Gateway
    * URLs it carries over its tunnel, or undefined to use the browser WebSocket.
    */

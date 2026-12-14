@@ -64,7 +64,7 @@ const PUBLIC_SESSION_ENTRY_SCRIPT = `(()=>{
     const main=document.querySelector("main[data-public-session]");
     if(main&&!main.hasAttribute("data-entry-pending")){
       const title=main.querySelector(".article-head h1").textContent;
-      document.title=title+" · OpenClaw";
+      document.title=title+" · Halo";
       for(const node of main.querySelectorAll("[data-public-title]"))node.textContent=title;
       const state=main.querySelector(".article-head .reader-meta");
       if(state)main.querySelector(".reader-topbar .reader-meta")?.replaceWith(state.cloneNode(true));
@@ -126,7 +126,7 @@ const PUBLIC_SESSION_ENTRY_SCRIPT = `(()=>{
   function showUnavailable(main){
     if(!main?.hasAttribute("data-entry-pending"))return;
     main.removeAttribute("data-entry-pending");
-    document.title=main.querySelector(".entry-result h1").textContent+" · OpenClaw";
+    document.title=main.querySelector(".entry-result h1").textContent+" · Halo";
   }
   function probeFailed(){
     if(!pending)return;
@@ -225,7 +225,7 @@ const PUBLIC_SESSION_ENTRY_SCRIPT = `(()=>{
       if(document.hidden||!current)return;
       if(!main){
         // Legacy token links return a plain 404 rather than a reader document.
-        if(response.status===404){current.textContent=t("revoked");current.classList.remove("reader");current.dataset.publicRefresh="false";document.title=t("unavailableTitle")+" · OpenClaw";observer?.disconnect();updateControls();return}
+        if(response.status===404){current.textContent=t("revoked");current.classList.remove("reader");current.dataset.publicRefresh="false";document.title=t("unavailableTitle")+" · Halo";observer?.disconnect();updateControls();return}
         throw new Error("Refresh failed");
       }
       const y=window.scrollY;
@@ -290,7 +290,7 @@ function railIcon(paths: string): string {
 }
 // The shell's aria-hidden covers the sidebar wordmark's label.
 const SIDEBAR_WORDMARK = openClawWordmarkSvg
-  .replace('class="wordmark" role="img" aria-label="OpenClaw"', 'class="list-brand"')
+  .replace('class="wordmark halo-wordmark" role="img" aria-label="Halo"', 'class="list-brand"')
   .replaceAll("openclaw-wordmark-shell", "openclaw-sidebar-shell");
 function ghostRows(widths: number[]): string {
   return widths
@@ -503,7 +503,7 @@ export function renderPublicSessionDocument(params: {
             '<details class="tools"',
             `<details class="tools" data-public-item="${key}"`,
           )
-        : `<article class="message ${entry.role}${continued ? " continued" : ""}" data-public-item="${key}" ${copyLabel(entry.role === "user" ? "userMessage" : "assistantMessage")}><h2 class="speaker">${entry.role === "user" ? copyMarkup("user") : "OpenClaw"}</h2>${entry.role === "assistant" && !continued ? `<span class="avatar" aria-hidden="true">${LOBSTER_MARK}</span>` : ""}<div class="content" dir="auto">${entry.html}</div></article>`;
+        : `<article class="message ${entry.role}${continued ? " continued" : ""}" data-public-item="${key}" ${copyLabel(entry.role === "user" ? "userMessage" : "assistantMessage")}><h2 class="speaker">${entry.role === "user" ? copyMarkup("user") : "Halo"}</h2>${entry.role === "assistant" && !continued ? `<span class="avatar" aria-hidden="true">${LOBSTER_MARK}</span>` : ""}<div class="content" dir="auto">${entry.html}</div></article>`;
     const revision = createHash("sha256").update(html).digest("hex").slice(0, 24);
     return html.replace(
       `data-public-item="${key}"`,
@@ -512,7 +512,7 @@ export function renderPublicSessionDocument(params: {
   });
   const description = params.unavailable
     ? "Log in to open conversations you have access to."
-    : "A public, read-only OpenClaw conversation. No login required.";
+    : "A public, read-only Halo conversation. No login required.";
   const canonicalMetadata = params.canonicalUrl
     ? `<link rel="canonical" href="${escapeHtml(params.canonicalUrl)}">
 <meta property="og:url" content="${escapeHtml(params.canonicalUrl)}">`
@@ -530,14 +530,14 @@ export function renderPublicSessionDocument(params: {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow">
 ${isLatest ? '<noscript><meta http-equiv="refresh" content="15"></noscript>' : ""}
-<title>${entryPending ? "OpenClaw" : `${title} · OpenClaw`}</title>${canonicalMetadata}
-<meta property="og:type" content="website"><meta property="og:site_name" content="OpenClaw">
+<title>${entryPending ? "Halo" : `${title} · Halo`}</title>${canonicalMetadata}
+<meta property="og:type" content="website"><meta property="og:site_name" content="Halo">
 <meta property="og:title" content="${title}"><meta property="og:description" content="${description}">
 <meta property="og:image" content="${escapeHtml(params.cardUrl)}">
 <meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${title} · OpenClaw public session">
+<meta property="og:image:alt" content="${title} · Halo public session">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${escapeHtml(params.cardUrl)}"><meta name="twitter:image:alt" content="${title} · OpenClaw public session">
+<meta name="twitter:image" content="${escapeHtml(params.cardUrl)}"><meta name="twitter:image:alt" content="${title} · Halo public session">
 <link rel="stylesheet" href="${escapeHtml(params.assetBasePath)}/fonts/instrument-sans.css">
 ${params.unavailable ? "" : `<link rel="stylesheet" href="${escapeHtml(params.assetBasePath)}/fonts/space-grotesk.css"><link rel="stylesheet" href="${escapeHtml(params.assetBasePath)}/fonts/jetbrains-mono.css">`}
 <style>

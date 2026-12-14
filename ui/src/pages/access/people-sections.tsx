@@ -80,7 +80,7 @@ export function PendingRequests(props: {
           <For each={props.invites} keyed={(invite) => invite.inviteId}>
             {(invite) => {
               const pending = () => invite().pending!;
-              const who = () => pending().reported.email || "OpenClaw ID account";
+              const who = () => pending().reported.email || "Halo account";
               return (
                 <li
                   class="ocid-access__row ocid-access__row--request"
@@ -171,7 +171,7 @@ export function PendingRequests(props: {
                       <code>{props.fingerprints.get(pending().devicePub) ?? "unavailable"}</code>
                     </p>
                     <p class="ocid-access__hint">
-                      OpenClaw ID provided this email and approximate location. Device details are
+                      Halo ID provided this email and approximate location. Device details are
                       unavailable.
                     </p>
                   </details>

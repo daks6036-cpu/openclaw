@@ -49,7 +49,7 @@ export async function createDeviceMail(
   const mail = signedDeviceMail(currentClient, clawId, signer, own.cert, signal);
   const account = openClawIdAccount();
   if (!account) {
-    throw new Error("Sign in with OpenClaw ID to approve another device.");
+    throw new Error("Sign in with Halo ID to approve another device.");
   }
   const peer = await loadMailboxPeerSigner(clawId);
   const ts = Math.floor(Date.now() / 1000);
@@ -82,7 +82,7 @@ function signedDeviceMail(
       signal.throwIfAborted();
       const account = openClawIdAccount();
       if (!account) {
-        throw new Error("OpenClaw ID sign-in expired. Sign in again to continue.");
+        throw new Error("Halo ID sign-in expired. Sign in again to continue.");
       }
       const route = deviceMailRoute(operation, clawId, after);
       const body = payload === undefined ? "" : JSON.stringify(payload);

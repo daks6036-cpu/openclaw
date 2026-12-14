@@ -87,7 +87,7 @@ function errorCode(error: unknown): string | undefined {
   return "code" in error && typeof error.code === "string" ? error.code : undefined;
 }
 
-/** Translate known OpenClaw ID refusals without guessing a cause from backend prose. */
+/** Translate known Halo ID refusals without guessing a cause from backend prose. */
 export function openClawIdUiError(
   error: unknown,
   context: OpenClawIdErrorContext = "setup",
@@ -114,8 +114,8 @@ export function openClawIdUiError(
     "This browser is not an owner device for this claw.": "errorNotOwner",
     "This browser does not hold an active owner device key.": "errorNotOwner",
     "This browser is no longer an active owner device.": "errorNotOwner",
-    "Sign in with OpenClaw ID to approve another device.": "errorApprovalSignIn",
-    "OpenClaw ID sign-in expired. Sign in again to continue.": "errorSignedOut",
+    "Sign in with Halo ID to approve another device.": "errorApprovalSignIn",
+    "Halo ID sign-in expired. Sign in again to continue.": "errorSignedOut",
     "This browser needs Web Locks to coordinate owner approval across tabs.":
       "errorApprovalBrowser",
     "Another tab is listening for owner approval. Use that tab, or close it and Retry here.":

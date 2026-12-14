@@ -12,7 +12,7 @@ import { startEarlyApplicationGateway } from "./app/early-gateway.ts";
 import { openClawIdDocumentConfig } from "./app/openclaw-id-document.ts";
 import { OPENCLAW_ID_CALLBACK_PATH } from "./lib/openclaw-id/callback-contract.ts";
 
-// The OpenClaw ID sign-in popup returns to the SPA document; it only hands the
+// The Halo ID sign-in popup returns to the SPA document; it only hands the
 // code back to the tab that opened it and never starts the application.
 const openclawIdDocument = openClawIdDocumentConfig();
 if (

@@ -3,7 +3,7 @@ import { en } from "./en.ts";
 
 const enOpenClawId = {
   openclawId: {
-    errorApprovalSignIn: "Sign in with OpenClaw ID to approve another browser.",
+    errorApprovalSignIn: "Sign in with Halo ID to approve another browser.",
     errorApprovalBrowser:
       "This browser cannot approve another browser. Use a different approved owner browser or your recovery kit.",
     errorApprovalTab:
@@ -14,22 +14,22 @@ const enOpenClawId = {
       "Wait for the verification number on both screens. Approve only if the numbers match.",
     technicalDetails: "Technical details",
     errorRegistrationUnsettled:
-      "This claw's registration with OpenClaw ID isn't finished. Publish it first, then move to new keys.",
+      "This claw's registration with Halo ID isn't finished. Publish it first, then move to new keys.",
     errorNotPrepared: "Setup is not ready. Close this dialog and start again.",
     errorAlreadyLinked:
       "Remote access is already set up. Close this dialog and check its status in the account menu.",
     errorBindingUnpublished:
-      "OpenClaw ID doesn't have this claw's new keys yet. Publish them from the account menu, then unlink.",
+      "Halo ID doesn't have this claw's new keys yet. Publish them from the account menu, then unlink.",
     errorClawChanged: "This claw changed since this warning. Close it and check again.",
     errorNotLinked:
       "Remote access is not set up. Turn it on from the computer that runs this claw.",
-    errorIssuerUnavailable: "Could not reach OpenClaw ID. Try again shortly.",
+    errorIssuerUnavailable: "Could not reach Halo ID. Try again shortly.",
     errorIssuerInvalid:
-      "Sign-in stopped because OpenClaw ID could not be verified. Ask the person who manages this claw to check its setup.",
+      "Sign-in stopped because Halo ID could not be verified. Ask the person who manages this claw to check its setup.",
     errorAccountInvalid:
       "Sign-in stopped because your account could not be verified. Start sign-in again.",
     errorSignInExpired: "This sign-in expired or was already used. Start sign-in again.",
-    errorSignedOut: "Your OpenClaw ID sign-in expired. Sign in again.",
+    errorSignedOut: "Your Halo ID sign-in expired. Sign in again.",
     errorTokenExchange: "Could not finish signing in. Start again.",
     errorVerification:
       "This change stopped because the claw or access request could not be verified. Review its details before trying again.",
@@ -54,7 +54,7 @@ const enOpenClawId = {
     errorConflict:
       "The saved setup or access details conflict with this request. Refresh and review them before trying again.",
     errorRequest: "The request could not be accepted. Check the details you entered and try again.",
-    errorSignInLocal: "Sign in from OpenClaw on the computer that runs this claw.",
+    errorSignInLocal: "Sign in from Halo on the computer that runs this claw.",
     errorLinkCodeUnavailable: "Could not get a link code. Try again shortly.",
     errorUnavailable: "Could not finish remote access setup. Try again shortly.",
     error_setup:
@@ -68,9 +68,9 @@ const enOpenClawId = {
     error_approval:
       "Could not confirm the approval. Check Signed-in devices. If the new browser has access, remove its access before starting a new request.",
     error_saveKit: "Could not save the kit this way. Use another option or copy it.",
-    error_signOut: "Could not sign out of OpenClaw ID. Reload this page and try again.",
+    error_signOut: "Could not sign out of Halo ID. Reload this page and try again.",
     error_open: "Could not open this. Try again.",
-    menuTitle: "OpenClaw ID",
+    menuTitle: "Halo ID",
     approveNewDevice: "Approve a new device",
     approvalNotice: "A new device is asking for owner access",
     approvalMemberClaim: "This request says it’s from {member}.",
@@ -78,7 +78,7 @@ const enOpenClawId = {
     browserRequestUnverified: "Unverified request",
     browserRequestContext: "{browser} · {time} left",
     browserRequestMember: "a member",
-    browserRequestLocation: "Location reported by OpenClaw ID: {location}",
+    browserRequestLocation: "Location reported by Halo ID: {location}",
     memberDeviceAddedNotice: "A member added a device",
     memberDeviceAddedNoticeBody:
       "It has the member’s existing role. Review or remove member devices in Remote access.",
@@ -88,20 +88,20 @@ const enOpenClawId = {
     kitUsedNoticeUnknown: "Your recovery kit was used to add a device",
     kitUsedNoticeBody:
       "If this wasn’t you, remove it in Signed-in devices. Your recovery kit can still add devices: to stop it, relink this claw as a new claw on the computer that runs it.",
-    signIn: "Sign in with OpenClaw ID",
+    signIn: "Sign in with Halo ID",
     signInLocalOnly:
       "Sign in through Tailscale or another personal sign-in, or on the computer that runs this claw.",
-    errorSignInCancelled: "Sign-in was cancelled in OpenClaw ID.",
+    errorSignInCancelled: "Sign-in was cancelled in Halo ID.",
     errorDeviceSignInUnsupported:
-      "OpenClaw ID can't sign in this browser yet. Sign in on the computer that runs this claw.",
+      "Halo ID can't sign in this browser yet. Sign in on the computer that runs this claw.",
     signInUnconfigured:
-      "OpenClaw ID is not set up for this claw. Ask the person who manages it to finish setup.",
-    signedIn: "Signed in to OpenClaw ID as {account}",
-    signOut: "Sign out of OpenClaw ID",
+      "Halo ID is not set up for this claw. Ask the person who manages it to finish setup.",
+    signedIn: "Signed in to Halo ID as {account}",
+    signOut: "Sign out of Halo ID",
     signOutReachability: "This claw stays reachable for you and the people you've invited.",
     localOperator: "Local access",
     thisComputer: "This computer",
-    accountFallback: "OpenClaw ID account",
+    accountFallback: "Halo ID account",
     ownerRole: "Owner",
     memberRoleOnClaw: "{role} on {claw}",
     thisClaw: "this claw",
@@ -118,7 +118,7 @@ const enOpenClawId = {
     yourDevices: "Signed-in devices",
     reachOffer: "Signed in as {account}. Reach this claw from anywhere?",
     makeReachableLocalOnly:
-      "To turn on remote access, sign in as an admin through Tailscale or another personal sign-in, or open OpenClaw on the computer that runs this claw.",
+      "To turn on remote access, sign in as an admin through Tailscale or another personal sign-in, or open Halo on the computer that runs this claw.",
     makeReachableAdminOnly: "Only an admin can turn on remote access for this claw.",
     needsLoaderDomain:
       "Remote access is not set up for this claw. Ask the person who manages it to finish setup.",
@@ -126,8 +126,8 @@ const enOpenClawId = {
     roleOperator: "Operator",
     roleViewer: "Viewer",
     moveToNewKeys: "Move to new keys",
-    unlinkFromOpenClawId: "Unlink from OpenClaw ID",
-    keyRecoverySignIn: "Sign in with OpenClaw ID from the account menu, then move to new keys.",
+    unlinkFromHaloId: "Unlink from Halo ID",
+    keyRecoverySignIn: "Sign in with Halo ID from the account menu, then move to new keys.",
     keysMissing: "Remote access is off: a key file is missing",
     keysMismatch: "Remote access is off: a key file doesn't match",
     keysRefusedDetail:
@@ -136,7 +136,7 @@ const enOpenClawId = {
     bindingSupersededDetail:
       "Its keys were moved on another computer, or a restored backup is older. If you didn't move them, move to new keys now with your recovery kit.",
     needsLinkCode: "New keys aren't published yet",
-    needsLinkCodeDetail: "Publish them so your devices can reach this claw.",
+    needsLinkCodeDetail: "Publish them so your devices can reach this app.",
     publishNewKeys: "Publish new keys",
     newKeysPublished: "New keys published",
     memberAskedToJoin: "{name} asked to join",
@@ -151,7 +151,7 @@ const enOpenClawId = {
   },
 } satisfies TranslationMap;
 
-/** Registers the OpenClaw ID account menu strings (loaded with the sidebar). */
+/** Registers the Halo ID account menu strings (loaded with the sidebar). */
 export const registerOpenClawIdEnglish = Object.assign(
   () => Object.assign(en.openclawId, enOpenClawId.openclawId),
   { catalog: enOpenClawId },

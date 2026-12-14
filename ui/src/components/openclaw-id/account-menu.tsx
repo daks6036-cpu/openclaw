@@ -1,4 +1,4 @@
-// Connection-aware OpenClaw ID account menu. Gateway-verified identity owns the
+// Connection-aware Halo ID account menu. Gateway-verified identity owns the
 // header; local browser sign-in controls only the loopback onboarding actions.
 import type { GatewayBrowserClient } from "../../api/gateway.ts";
 import { registerOpenClawIdEnglish } from "../../i18n/locales/en-openclaw-id.ts";
@@ -72,7 +72,7 @@ export function openClawIdMenuIdentity(status: OpenClawIdStatusResult) {
   }
   const account = openClawIdAccount();
   if (status.accountSignIn === "device") {
-    // A personal sign-in already names the person; this browser's OpenClaw ID (verified by
+    // A personal sign-in already names the person; this browser's Halo ID (verified by
     // the Gateway when it was issued) is shown beside it and grants nothing here.
     return account
       ? {
@@ -188,7 +188,7 @@ function keyAttentionEntries(
   return entries;
 }
 
-// Unlinking signs with this computer's Gateway key over direct loopback; it needs no OpenClaw ID
+// Unlinking signs with this computer's Gateway key over direct loopback; it needs no Halo ID
 // sign-in, so it stays reachable when the account session expired, and when only the endpoint key
 // is refused. Hidden when the Gateway key is refused. Never offered over the tunnel.
 function unlinkEntries(status: OpenClawIdStatusResult): MenuEntry[] {
@@ -478,7 +478,7 @@ function setupSignedIn(status: OpenClawIdStatusResult): OpenClawIdSignedIn | nul
 }
 
 /**
- * Runs an OpenClaw ID menu command. Returns false for values it does not own.
+ * Runs an Halo ID menu command. Returns false for values it does not own.
  * Call synchronously from the menu selection so the sign-in popup keeps the
  * click's user activation.
  */
@@ -585,7 +585,7 @@ export function selectOpenClawIdMenuValue(
         const { publishWithLinkCode } = await import("../../lib/openclaw-id/rebind.ts");
         const { publication } = await publishWithLinkCode(client, signedIn);
         if (publication?.state === "failed") {
-          throw Object.assign(new Error("OpenClaw ID publication failed"), publication);
+          throw Object.assign(new Error("Halo ID publication failed"), publication);
         }
         context.onKeysChanged?.();
         showToast({ severity: "success", message: t("openclawId.newKeysPublished") });

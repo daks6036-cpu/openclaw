@@ -125,7 +125,7 @@ export function omitCuratedOwnedConfigLeaves(
 
 /**
  * Removes curated-page leaves from the raw editor schema. The config page has
- * already removed the OpenClaw ID keys while its Labs switch is off.
+ * already removed the Halo ID keys while its Labs switch is off.
  */
 export function omitEditorOwnedConfigLeaves(schema: JsonSchema): JsonSchema {
   return omitCuratedOwnedConfigLeaves(schema, "", true);

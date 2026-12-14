@@ -36,7 +36,7 @@ const enMemoryImport = {
     confirmDescription: "Copy {count} selected memory files into this agent workspace.",
     confirmReplace:
       "Existing destination files will be backed up in the migration report before replacement.",
-    confirmBackup: "OpenClaw creates a verified pre-import backup before copying memory.",
+    confirmBackup: "Halo creates a verified pre-import backup before copying memory.",
     confirmImport: "Import memory",
     disconnected: "Reconnect to import memory.",
     adminRequired: "You need admin access to import memory.",
@@ -48,7 +48,7 @@ const enMemoryImport = {
     backfillIncomplete: "Some sessions still need to be imported. Try again.",
     title: "Import agent memory",
     subtitle:
-      "Review Codex consolidated memory and Claude Code auto-memory before copying it into OpenClaw.",
+      "Review Codex consolidated memory and Claude Code auto-memory before copying it into Halo.",
     agent: "Destination agent",
     chooseAgent: "Choose an agent",
     replaceExisting: "Replace existing files",

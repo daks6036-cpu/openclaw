@@ -73,7 +73,7 @@ const enDevices = {
       autoPaired: "auto-paired",
       openclawIdLabel: "Access",
       openclawIdManaged:
-        "Connects through OpenClaw ID. Manage people on the Access page, and your own browsers under Signed-in devices in the account menu.",
+        "Connects through Halo ID. Manage people on the Access page, and your own browsers under Signed-in devices in the account menu.",
       openclawIdOpen: "Open Access",
       versionDrift: "Version drift",
       versionDriftTitle:
@@ -82,7 +82,7 @@ const enDevices = {
       workerMissing: "Device software missing",
       backgroundStopUnavailable: "Background Stop limited",
       backgroundStopUnavailableTitle:
-        "Update OpenClaw on this device and reconnect it to confirm background-command termination when someone loses access. Run openclaw update, then openclaw node restart on a headless node.",
+        "Update Halo on this device and reconnect it to confirm background-command termination when someone loses access. Run openclaw update, then openclaw node restart on a headless node.",
       workerMissingTitle:
         "Required device software is missing. Start a new session on this device to reinstall it.",
       manualWake: "Manual wake required",
@@ -127,7 +127,7 @@ const enDevices = {
       rotateWithheldNext: "The previous token no longer works.",
       rotateWithheldException: "If it doesn’t reconnect on its own, pair it again.",
       rotateWithheldNote: "The new token isn’t shown here because it belongs to another device.",
-      gateway: "Computer running OpenClaw",
+      gateway: "Computer running Halo",
       unknownClient: "Unknown device",
       revoked: "Revoked",
       rotate: "Rotate",
@@ -163,7 +163,7 @@ const enDevices = {
         "Switching devices discards unsaved command approval changes for the current device. These changes can’t be recovered.",
       discardConfirm: "Discard changes",
       host: "Device",
-      gateway: "Computer running OpenClaw",
+      gateway: "Computer running Halo",
       selectNode: "Select device",
       noNodes: "No devices support command approvals yet.",
       defaults: "Host defaults",
@@ -213,7 +213,7 @@ const enDevices = {
       lifecycleUnavailable: "Couldn’t track this connection. Update the Gateway and try again.",
       statusFailed: "Couldn’t check whether the device connected.",
       checkConnectionStatus: "Check connection status",
-      qrAlt: "OpenClaw mobile pairing QR code",
+      qrAlt: "Halo mobile pairing QR code",
       qrUnavailable: "QR unavailable. Copy the setup code instead.",
       copySetupCode: "Copy setup code",
       nodeExpiresIn: "This setup link expires in {time}.",
@@ -222,7 +222,7 @@ const enDevices = {
       showSetupCode: "Show setup code",
       pending: "Device requests waiting for review: {count}",
       review: "Review",
-      waiting: "Official OpenClaw mobile apps connect automatically after scanning.",
+      waiting: "Official Halo mobile apps connect automatically after scanning.",
       pairedTitle: "Device connected",
       deliveryUncertainTitle: "Couldn’t confirm the device connected",
       deliveryUncertainHint:

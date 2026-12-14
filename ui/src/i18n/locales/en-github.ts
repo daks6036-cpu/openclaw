@@ -136,20 +136,20 @@ const enGitHub = {
     effectPush: "push",
     effectPullRequest: "pull request",
     personalWorkspace:
-      "Wait for work to finish and bring it back to the computer running OpenClaw to publish with My GitHub.",
+      "Wait for work to finish and bring it back to the computer running Halo to publish with My GitHub.",
     unidentified: "Sign in with a personal profile to use My GitHub.",
     sharedUnavailable: {
       unavailable:
-        "No GitHub account is available on the computer running OpenClaw. Sign in with gh auth login on the computer running OpenClaw, or add an account in Settings \u2192 Profile \u2192 GitHub accounts. My GitHub is separate and optional.",
+        "No GitHub account is available on the computer running Halo. Sign in with gh auth login on the computer running Halo, or add an account in Settings \u2192 Profile \u2192 GitHub accounts. My GitHub is separate and optional.",
       changed: "The shared GitHub account changed. Reload and try publishing again.",
       rate_limited:
         "Couldn’t verify the GitHub account because of a rate limit. Wait and try publishing again; you don’t need to reconnect.",
       unverified:
-        "Couldn’t verify the GitHub account. Try publishing again or check gh auth status on the computer running OpenClaw.",
+        "Couldn’t verify the GitHub account. Try publishing again or check gh auth status on the computer running Halo.",
       unsupported_workspace:
         "Publishing a PR needs a repository workspace owned by this session. Agent gh commands still work; reconnecting GitHub won’t help.",
       unknown:
-        "Couldn’t verify the publishing account. Reload and try again, or check gh auth status on the computer running OpenClaw. Accounts in Settings are optional; My GitHub is separate.",
+        "Couldn’t verify the publishing account. Reload and try again, or check gh auth status on the computer running Halo. Accounts in Settings are optional; My GitHub is separate.",
     },
   },
 } satisfies TranslationMap;

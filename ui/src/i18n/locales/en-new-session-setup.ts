@@ -20,7 +20,7 @@ const enNewSessionSetup = {
     deviceFolderUnavailable:
       "This device can’t use an existing folder right now. Check its connection and session hosting, or choose another workspace.",
     deviceFolderRuntimeUnsupported:
-      "This model can’t work in an existing device folder. Choose an OpenClaw model or another workspace; your folder path is kept.",
+      "This model can’t work in an existing device folder. Choose an Halo model or another workspace; your folder path is kept.",
     deviceFolderPathRequired:
       "Enter an absolute path to an existing folder on the selected device.",
     deviceFolderAttachmentsUnsupported:
@@ -149,9 +149,9 @@ const enNewSessionSetup = {
     created: "Session created",
     startInTerminal: "Start in terminal",
     nativeTerminalHint:
-      "Starts the native CLI on the selected device using its own account and configuration. This doesn’t create an OpenClaw session.",
+      "Starts the native CLI on the selected device using its own account and configuration. This doesn’t create an Halo session.",
     nativeTerminalHintTooltip:
-      "Opens the native CLI on the selected device with its own account and settings—not an OpenClaw session.",
+      "Opens the native CLI on the selected device with its own account and settings—not an Halo session.",
     chooseNativeHost: "Choose a device for the native CLI",
     nativeHostsUnavailable:
       "No native CLI is available. Install it on this computer or connect a device with CLI access, then reconnect to the Gateway.",
@@ -254,7 +254,7 @@ const enNewSessionSetup = {
     connectMachineTeamHint:
       "Installs a background service that connects this device to your team and can run agent sessions.",
     connectMachineCommandOnly: "Command access only (no agent sessions)",
-    connectMachineInstalled: "Already have OpenClaw installed? Run this command:",
+    connectMachineInstalled: "Already have Halo installed? Run this command:",
     connectMachineSingleUse: "This link is single-use and expires soon.",
     connectMachineSingleUseExpires: "This link is single-use and expires at {time}.",
     connectMachineFreshCode: "Create new code",

@@ -246,7 +246,7 @@ export type SidebarHealthAttention = OpenClawIdAttention & {
   openClawId: OpenClawIdAttention | null;
 };
 
-/** Publish ready account notices before the independent OpenClaw ID read settles. */
+/** Publish ready account notices before the independent Halo ID read settles. */
 export function readSidebarHealthAttention(
   client: GatewayBrowserClient,
   current: () => boolean,

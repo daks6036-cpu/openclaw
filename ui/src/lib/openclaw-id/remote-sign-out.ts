@@ -2,7 +2,7 @@
 // drops the tunnel and clears the origin session, not the trusted device keys.
 import { listen } from "../reactive/listener.ts";
 
-/** Disconnects this claw in every tab, then ends this browser's OpenClaw ID issuer session. */
+/** Disconnects this claw in every tab, then ends this browser's Halo ID issuer session. */
 export async function signOutOfRemoteOpenClawId(): Promise<void> {
   const controller = navigator.serviceWorker?.controller;
   if (!controller) {

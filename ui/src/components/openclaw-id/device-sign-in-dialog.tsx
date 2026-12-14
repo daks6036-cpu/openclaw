@@ -1,7 +1,7 @@
-// Sign in with OpenClaw ID over a personal sign-in (Tailscale, a trusted proxy), where the
+// Sign in with Halo ID over a personal sign-in (Tailscale, a trusted proxy), where the
 // issuer cannot redirect back to this origin: the Gateway starts a device sign-in, this
 // dialog shows its code and a link to the issuer, and the Gateway polls until the user
-// confirms. The account only proves which OpenClaw ID this browser holds.
+// confirms. The account only proves which Halo ID this browser holds.
 import "./owner-devices-dialog.css";
 import { createSignal, onSettled, Show } from "solid-js";
 import type { GatewayBrowserClient } from "../../api/gateway.ts";

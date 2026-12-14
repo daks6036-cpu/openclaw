@@ -6,7 +6,7 @@ const enLogin = {
   connection: {
     help: {
       title: "How to connect",
-      step1: "On the computer where OpenClaw is installed, start the Gateway:",
+      step1: "On the computer where Halo is installed, start the Gateway:",
       step2: "Get a one-time sign-in link:",
       step3:
         "Enter the Gateway URL and secret above, or open the link. Example for the work profile: openclaw --profile work dashboard.",
@@ -15,8 +15,8 @@ const enLogin = {
   },
   login: {
     unsupportedBrowser: {
-      title: "Update your browser to use OpenClaw",
-      description: "This browser is missing features OpenClaw needs to display menus and dialogs.",
+      title: "Update your browser to use Halo",
+      description: "This browser is missing features Halo needs to display menus and dialogs.",
       apple: "Use macOS 26.2 or iOS 26.2 or later, with Safari 26.2 or later.",
       browsers: "You can also use Chrome or Firefox released within the last six months.",
       native: "On an older Mac, open this page in an up-to-date browser instead.",
@@ -24,15 +24,15 @@ const enLogin = {
       opened: "Opened in your default browser.",
       failed: "Couldn’t open your browser. Copy this page’s address into an up-to-date browser.",
     },
-    heading: "Connect to OpenClaw",
-    lede: "Enter the Gateway URL and secret, or open the one-time link from openclaw dashboard on the computer running OpenClaw.",
+    heading: "Connect to Halo",
+    lede: "Enter the Gateway URL and secret, or open the one-time link from openclaw dashboard on the computer running Halo.",
     gatewayUrl: "Gateway URL",
     gatewaySettings: "Gateway settings",
     secret: "Gateway secret",
     setupCodeHint:
-      "This is a device setup code for the OpenClaw mobile app, not the Gateway secret. Paste it in the app's Gateway settings instead; the Gateway secret comes from openclaw gateway auth-token --show on the Gateway host.",
+      "This is a device setup code for the Halo mobile app, not the Gateway secret. Paste it in the app's Gateway settings instead; the Gateway secret comes from openclaw gateway auth-token --show on the Gateway host.",
     secretPlaceholder: "Paste the token or type the password",
-    runOnHost: "Run on the computer running OpenClaw",
+    runOnHost: "Run on the computer running Halo",
     browserPair: {
       action: "Pair this browser",
       open: "Pair with a code instead",
@@ -106,7 +106,7 @@ const enLogin = {
         passwordTitle: "This Gateway expects its password",
         summary: "Couldn’t connect to {host}. Enter its token or password to continue.",
         stepPaste:
-          "On the computer running OpenClaw, run openclaw gateway auth-token --show. Paste its token into Gateway secret.",
+          "On the computer running Halo, run openclaw gateway auth-token --show. Paste its token into Gateway secret.",
         stepProfile:
           "Example for the work profile: openclaw --profile work gateway auth-token --show",
         stepPassword: "Type the configured Gateway password into Gateway secret.",
@@ -119,7 +119,7 @@ const enLogin = {
         summary:
           "Couldn’t connect with this token or password. Check that it belongs to this Gateway and try again.",
         stepDashboard:
-          "On the computer running OpenClaw, run openclaw dashboard --no-open for a fresh link, or openclaw gateway auth-token --show to recover the token.",
+          "On the computer running Halo, run openclaw dashboard --no-open for a fresh link, or openclaw gateway auth-token --show to recover the token.",
         stepReplace: "Replace the Gateway secret with the token for this Gateway URL.",
       },
       bootstrapInvalid: {
@@ -129,12 +129,12 @@ const enLogin = {
         stepOpen:
           "Open the new link in this browser. Pairing links work once and expire after ten minutes.",
         stepJson:
-          "If the browser or clipboard is unavailable, run openclaw dashboard --json on the computer running OpenClaw and open its browserUrl in this browser.",
+          "If the browser or clipboard is unavailable, run openclaw dashboard --json on the computer running Halo and open its browserUrl in this browser.",
       },
       trustedProxy: {
         title: "Proxy authentication required",
         summary: "Couldn’t verify your proxy sign-in. Sign in through the proxy to continue.",
-        stepSignIn: "Open OpenClaw through the sign-in proxy, not the Gateway directly.",
+        stepSignIn: "Open Halo through the sign-in proxy, not the Gateway directly.",
         stepHeaders:
           "Ask an admin to check identity headers, required-header forwarding on WebSocket upgrade requests, and your account access.",
         stepNoToken: "A Gateway token cannot replace proxy authentication.",
@@ -155,17 +155,17 @@ const enLogin = {
         metadataTitle: "Re-approve this browser",
         restoreTitle: "Approve this browser again",
         restoreSummary:
-          "Couldn’t connect to {host} because this browser’s {role} access is no longer active. The request asks for the same access it had before, nothing new. Approve it on the computer running OpenClaw.",
+          "Couldn’t connect to {host} because this browser’s {role} access is no longer active. The request asks for the same access it had before, nothing new. Approve it on the computer running Halo.",
         roleSummary:
-          "Couldn’t connect to {host} because this browser is asking for the {role} role, which it doesn’t have yet. Approve the request on the computer running OpenClaw.",
+          "Couldn’t connect to {host} because this browser is asking for the {role} role, which it doesn’t have yet. Approve the request on the computer running Halo.",
         scopeSummary:
-          "Couldn’t connect to {host} because this browser is asking for more access: {scopes}. Approve the request on the computer running OpenClaw.",
+          "Couldn’t connect to {host} because this browser is asking for more access: {scopes}. Approve the request on the computer running Halo.",
         summary:
-          "Couldn’t connect to {host} until this browser is approved. Approve it on the computer running OpenClaw.",
+          "Couldn’t connect to {host} until this browser is approved. Approve it on the computer running Halo.",
         upgradeSummary:
-          "Couldn’t connect to {host} with the requested access. Approve the new request on the computer running OpenClaw.",
+          "Couldn’t connect to {host} with the requested access. Approve the new request on the computer running Halo.",
         stepDashboard:
-          "For a one-time link, run openclaw dashboard on the computer running OpenClaw and open the link in this browser.",
+          "For a one-time link, run openclaw dashboard on the computer running Halo and open the link in this browser.",
         stepProfile: "Example for the work profile: openclaw --profile work {approve}",
         stepLatest:
           "This previews the newest request. Run the printed approval command only if the device matches this browser.",
@@ -190,7 +190,7 @@ const enLogin = {
         summary:
           "Couldn’t connect over HTTP because this browser needs a secure page to identify itself.",
         stepHttps:
-          "Use HTTPS/Tailscale Serve, or open http://127.0.0.1:18789 on the computer running OpenClaw.",
+          "Use HTTPS/Tailscale Serve, or open http://127.0.0.1:18789 on the computer running Halo.",
         stepAvoidDisable:
           "Don’t use a remote HTTP URL. A token or password can’t replace browser device identity.",
       },
@@ -205,14 +205,14 @@ const enLogin = {
       protocol: {
         title: "Protocol mismatch",
         summary:
-          "Couldn’t connect because this page and the Gateway use different versions. Reopen OpenClaw.",
+          "Couldn’t connect because this page and the Gateway use different versions. Reopen Halo.",
         refresh: "Refresh page",
         stepDashboard:
-          "Reopen OpenClaw with openclaw dashboard so the web app and Gateway come from the same install.",
+          "Reopen Halo with openclaw dashboard so the web app and Gateway come from the same install.",
         stepDevUi:
           "If using pnpm ui:dev, rebuild or restart the dev UI against the current checkout.",
         stepRestart:
-          "Restart the Gateway after updating OpenClaw so it serves the current protocol.",
+          "Restart the Gateway after updating Halo so it serves the current protocol.",
       },
       network: {
         title: "Gateway unreachable",
@@ -222,7 +222,7 @@ const enLogin = {
         stepUrl:
           "Check the Gateway URL and use wss:// when the Gateway is behind HTTPS/Tailscale Serve.",
         stepDashboard:
-          "Run openclaw dashboard --no-open on the computer running OpenClaw for the current URL and sign-in details.",
+          "Run openclaw dashboard --no-open on the computer running Halo for the current URL and sign-in details.",
       },
     },
   },

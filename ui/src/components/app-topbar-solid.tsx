@@ -2,7 +2,6 @@ import type { JSX } from "@solidjs/web";
 import { Show } from "solid-js";
 import type { ControlUiEnvironment } from "../../../src/gateway/control-ui-bootstrap-contract.js";
 import { beginNativeWindowDrag } from "../app/native-window-drag.ts";
-import { controlUiPublicAssetPath } from "../app/public-assets.ts";
 import type { GatewayStatus as GatewayStatusKind } from "../lib/gateway-status.ts";
 import { KEYBOARD_SHORTCUT_COMBOS } from "../lib/keyboard-shortcut-contract.ts";
 import { elementRef } from "../lib/reactive/element-ref.ts";
@@ -117,15 +116,14 @@ defineSolidBridge<Props>(
                   <GatewayStatus {...props.gatewayStatus!} />
                 </div>
               </Show>
-              <div class="topbar-brand" aria-label="OpenClaw">
-                <img
-                  class="topbar-brand__logo"
-                  src={controlUiPublicAssetPath("apple-touch-icon.png", props.resourceBasePath)}
-                  loading="lazy"
-                  alt=""
-                  aria-hidden="true"
-                />
-                <span class="topbar-brand__title">OpenClaw</span>
+              <div class="topbar-brand" aria-label="Halo">
+                <span class="topbar-brand__logo brand-halo" aria-hidden="true">
+                  <span class="brand-halo__ring" />
+                  <span class="brand-halo__orbit">
+                    <i class="brand-halo__spark" />
+                  </span>
+                </span>
+                <span class="topbar-brand__title">Halo</span>
                 <Show when={props.environment}>
                   {(environment) => (
                     <span class="control-ui-environment-pill">{environment().label}</span>

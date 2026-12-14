@@ -18,7 +18,7 @@ function problem(role: Role): string | undefined {
     ? `- The ${name} role requires a sandbox, but the ${engine} sandbox backend is not reachable from this Gateway.`
     : `- The ${name} role requires a sandbox, but the sandbox image ${readiness.image} is missing from ${engine}.${
         readiness.doctorBuilds
-          ? " It is OpenClaw's default sandbox image."
+          ? " It is Halo's default sandbox image."
           : " It is a custom image configured for this claw."
       }`;
 }

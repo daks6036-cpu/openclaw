@@ -5,7 +5,7 @@
 export function browserSignOutUrl(issuer: string, returnTo: string): string {
   const origin = new URL(issuer);
   if (origin.protocol !== "https:" || origin.username || origin.password) {
-    throw new Error("OpenClaw ID sign-out is unavailable: invalid issuer.");
+    throw new Error("Halo ID sign-out is unavailable: invalid issuer.");
   }
   const target = new URL(returnTo);
   target.search = "openclaw_id_signed_out=1";
@@ -19,7 +19,7 @@ export function browserSignOutUrl(issuer: string, returnTo: string): string {
 export function signedInIssuer(idToken: string): string {
   const payload = idToken.split(".")[1];
   if (!payload) {
-    throw new Error("OpenClaw ID sign-out is unavailable: no issuer.");
+    throw new Error("Halo ID sign-out is unavailable: no issuer.");
   }
   const decoded: unknown = JSON.parse(atob(payload.replaceAll("-", "+").replaceAll("_", "/")));
   if (
@@ -28,7 +28,7 @@ export function signedInIssuer(idToken: string): string {
     !("iss" in decoded) ||
     typeof decoded.iss !== "string"
   ) {
-    throw new Error("OpenClaw ID sign-out is unavailable: no issuer.");
+    throw new Error("Halo ID sign-out is unavailable: no issuer.");
   }
   return decoded.iss;
 }

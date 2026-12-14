@@ -17,9 +17,9 @@ const enModelControls = {
             "Uses Claude CLI with its native login or selected account. API-key accounts have separate API charges.",
         },
         anthropicApi: {
-          label: "API · OpenClaw",
+          label: "API · Halo",
           detail:
-            "Uses the Anthropic API through OpenClaw. API charges are separate from Claude subscriptions.",
+            "Uses the Anthropic API through Halo. API charges are separate from Claude subscriptions.",
         },
         anthropicConfigured: {
           label: "Configured route",
@@ -29,9 +29,9 @@ const enModelControls = {
       },
       completionRoutes: {
         api: {
-          label: "API · OpenClaw",
+          label: "API · Halo",
           detail:
-            "Uses the provider’s API connection with OpenClaw’s runtime. API usage is billed to that provider account.",
+            "Uses the provider’s API connection with Halo’s runtime. API usage is billed to that provider account.",
         },
         cli: {
           label: "{runtime} · native",
@@ -107,7 +107,7 @@ const enModelControls = {
       title: "Use {runtime}’s native permissions?",
       confirm: "Continue for this session",
       confirmMessage:
-        "{runtime} will run on the Gateway device under its own permissions. OpenClaw’s optional native tool and sandbox restrictions, including workspace-only restrictions, won’t be enforced for this harness. Only this session is changed; other sessions and global configuration stay unchanged. OpenClaw-managed tools keep their own policy checks.",
+        "{runtime} will run on the Gateway device under its own permissions. Halo’s optional native tool and sandbox restrictions, including workspace-only restrictions, won’t be enforced for this harness. Only this session is changed; other sessions and global configuration stay unchanged. Halo-managed tools keep their own policy checks.",
       retryMessage: "Continue will retry the message you just sent.",
       chooseAnother: "Choose another model to keep this session’s current execution restrictions.",
       failed: "Couldn’t change this session’s execution permissions. Try again.\n{error}",
@@ -115,11 +115,11 @@ const enModelControls = {
         "Couldn’t refresh this session. Reload to see the saved model and permissions.\n{error}",
       reasons: {
         "sandbox-required": "{runtime} can’t run because this session requires a sandbox.",
-        sandbox: "{runtime} uses native tools that can’t run inside the OpenClaw sandbox.",
+        sandbox: "{runtime} uses native tools that can’t run inside the Halo sandbox.",
         "workspace-only":
-          "{runtime} can’t enforce this session’s OpenClaw workspace-only restriction.",
+          "{runtime} can’t enforce this session’s Halo workspace-only restriction.",
         "permission-mode": "{runtime} can’t enforce this session’s current execution permissions.",
-        "tool-policy": "{runtime} can’t enforce this session’s OpenClaw native tool restrictions.",
+        "tool-policy": "{runtime} can’t enforce this session’s Halo native tool restrictions.",
         "remote-execution": "{runtime} can’t use this session’s remote execution target.",
       },
     },

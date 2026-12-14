@@ -48,7 +48,7 @@ const enMcpApp = {
       sandboxUnavailable: "Couldn’t load this app. Relaunch it and try again.",
       initializationTimedOut: "This app took too long to load. Try again.",
       requestFailed: "Couldn’t complete this app request. Try again.",
-      unsupportedResources: "This app returned a resource list OpenClaw can’t read.",
+      unsupportedResources: "This app returned a resource list Halo can’t read.",
       invalidSandboxUrl: "Couldn’t load this app. Check its URL and try again.",
     },
   },

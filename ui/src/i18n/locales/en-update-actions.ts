@@ -23,12 +23,12 @@ const enUpdateActions = {
     run: {
       title: "Update progress",
       toast: {
-        preparing: "Preparing OpenClaw update…",
-        processing: "Updating OpenClaw…",
-        succeeded: "OpenClaw updated",
-        failed: "OpenClaw update failed",
-        skipped: "OpenClaw update skipped",
-        "rolled-back": "OpenClaw update rolled back",
+        preparing: "Preparing Halo update…",
+        processing: "Updating Halo…",
+        succeeded: "Halo updated",
+        failed: "Halo update failed",
+        skipped: "Halo update skipped",
+        "rolled-back": "Halo update rolled back",
         details: "View update details",
       },
       phases: "Update phases",
@@ -74,15 +74,15 @@ const enUpdateActions = {
       },
       stepWarning: "Warning: {step}",
       prepareUpdaterDetails:
-        "Keeping a copy of the current updater so it can finish safely while OpenClaw is replaced.",
+        "Keeping a copy of the current updater so it can finish safely while Halo is replaced.",
       stepLabel: {
         snapshotSpace: "Checking space for the recovery backup",
         prepareUpdater: "Preparing the updater",
         snapshot: "Saving the recovery backup",
         fetch: "Downloading update revisions",
         install: "Installing dependencies",
-        update: "Installing OpenClaw",
-        build: "Building OpenClaw",
+        update: "Installing Halo",
+        build: "Building Halo",
         buildUi: "Building the web app",
         doctor: "Checking configuration and data",
       },
@@ -95,7 +95,7 @@ const enUpdateActions = {
       noKnownUpdateMessage:
         "Runs the Gateway updater and restarts it. The current version may be reinstalled.",
       macMessage:
-        "Hands this update to the OpenClaw Mac app, which installs it and restarts the Gateway it manages.",
+        "Hands this update to the Halo Mac app, which installs it and restarts the Gateway it manages.",
       impact:
         "Running sessions are interrupted and this page disconnects until the Gateway is back.",
       versions: "Installed {installed} · Available {available}",
@@ -125,7 +125,7 @@ const enUpdateActions = {
     dialog: {
       reconnecting: "Reconnecting…",
       restarting:
-        "The Gateway is restarting. This page disconnects and reconnects on its own. If it stays disconnected, run `openclaw triage` on the computer running OpenClaw to open a local coding agent for diagnosis and repair.",
+        "The Gateway is restarting. This page disconnects and reconnects on its own. If it stays disconnected, run `openclaw triage` on the computer running Halo to open a local coding agent for diagnosis and repair.",
       checkStatus: "Check status",
       checkingStatus: "Checking status…",
       statusRefreshed: "Status refreshed.",
@@ -134,7 +134,7 @@ const enUpdateActions = {
       retryUpdate: "Retry update",
       starting: "Starting update…",
       notStarted:
-        "The update request went unanswered. Run `openclaw triage` on the computer running OpenClaw and inspect the result before retrying.",
+        "The update request went unanswered. Run `openclaw triage` on the computer running Halo and inspect the result before retrying.",
     },
     channel: en.updates.channel,
     installKind: en.updates.installKind,
@@ -154,7 +154,7 @@ const enUpdateActions = {
     report: {
       title: "Report this update failure?",
       message:
-        "Review the sanitized report below. Named admins receive a prefilled issue to review and submit with their own GitHub account in their browser. Gateway owners authorize submission with the host's GitHub CLI account when available; otherwise OpenClaw offers a browser handoff or saves the sanitized report locally.",
+        "Review the sanitized report below. Named admins receive a prefilled issue to review and submit with their own GitHub account in their browser. Gateway owners authorize submission with the host's GitHub CLI account when available; otherwise Halo offers a browser handoff or saves the sanitized report locally.",
       submit: "Report failure",
       cancel: "Cancel",
     },

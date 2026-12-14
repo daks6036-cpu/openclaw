@@ -94,7 +94,7 @@ function renderControlUiUnavailableDocument(title: string): string {
   // Control UI default theme tokens and geometry (ui/src/styles); the fonts are app assets, so system faces stand in.
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light dark"><title>OpenClaw — Temporarily unavailable</title>
+<meta name="color-scheme" content="light dark"><title>Halo — Temporarily unavailable</title>
 <style>
 :root{color-scheme:light;--bg:#f8f8f8;--text:#353535;--text-strong:#202020;--muted:#5e5e5e;--accent:#bd4531;--mascot-ground:radial-gradient(closest-side,rgb(32 32 32/.16),rgb(32 32 32/.06) 60%,transparent);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px;line-height:1.55;letter-spacing:-.01em;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1015;--text:#bcbcc0;--text-strong:#f4f4f5;--muted:#8e8e97;--accent:#ff5c5c;--mascot-ground:radial-gradient(closest-side,rgb(0 0 0/.42),rgb(0 0 0/.16) 60%,transparent)}}
@@ -154,7 +154,7 @@ function serveControlUiUnavailableDocument(
     return false;
   }
   const html = renderControlUiUnavailableDocument(
-    startup.status === "starting" ? "OpenClaw is starting" : "OpenClaw is temporarily unavailable",
+    startup.status === "starting" ? "Halo is starting" : "Halo is temporarily unavailable",
   );
   const ingress = getRemoteControlUiIngressContext(req);
   applyControlUiSecurityHeaders(res, ingress);

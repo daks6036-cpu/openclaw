@@ -45,7 +45,7 @@ const enSettings = {
     followUpModeOverriding: "Overriding server default ({mode})",
     followUpModeReset: "Reset to server default",
     catalogOpenTarget: "Open external sessions in",
-    catalogOpenTargetViewer: "OpenClaw viewer",
+    catalogOpenTargetViewer: "Halo viewer",
     catalogOpenTargetTerminal: "Terminal",
     sidebar: {
       hiddenSessionSections: "Hidden session sections",
@@ -203,7 +203,7 @@ const enSettings = {
     },
     channels: {
       title: "Channels",
-      subtitle: "Channel status across OpenClaw.",
+      subtitle: "Channel status across Halo.",
       loadHint: "Load channels to see live status.",
       empty: "No channels yet.",
       connectedCount: "{connected}/{total} connected",
@@ -772,7 +772,7 @@ const enSettings = {
     readOnly: "You can view search settings, but only admins can change them.",
     setup: "Provider setup",
     setupHint:
-      "Configure a provider for OpenClaw web search. External harnesses may also supply their own search tools.",
+      "Configure a provider for Halo web search. External harnesses may also supply their own search tools.",
     configured: "Configured",
     pluginUnavailable: "Enable plugin to use",
     pluginMissing: "Install plugin to use",
@@ -798,7 +798,7 @@ const enSettings = {
     query: "Search query",
     queryTooLong: "Shorten the search query to {limit} characters or fewer.",
     queryPlaceholder: "What would you like to find?",
-    queryDefault: "OpenClaw documentation",
+    queryDefault: "Halo documentation",
     success: "Search succeeded",
     failure: "Couldn’t search. Try again.",
     duration: "{ms} ms",
@@ -865,7 +865,7 @@ const enSettings = {
       secret: "Gateway secret",
       secretPlaceholder: "Paste the token or type the password",
       setupCodeHint:
-        "This is a device setup code for the OpenClaw mobile app, not the Gateway secret. Paste it in the app's Gateway settings instead; the Gateway secret comes from openclaw gateway auth-token --show on the Gateway host.",
+        "This is a device setup code for the Halo mobile app, not the Gateway secret. Paste it in the app's Gateway settings instead; the Gateway secret comes from openclaw gateway auth-token --show on the Gateway host.",
       secretHint: "Tokens are saved for this tab after connecting. Passwords are never stored.",
       tokenHint: "Enter the Gateway token. It’s saved for this tab after connecting.",
       passwordHint: "Enter the Gateway password. It stays in memory for this tab.",
@@ -1055,7 +1055,7 @@ const enSettings = {
       idleTimeoutPlaceholder: "45m",
       setup: "Setup command",
       setupHelp:
-        "Optional shell command run before OpenClaw is installed; it must be safe to repeat.",
+        "Optional shell command run before Halo is installed; it must be safe to repeat.",
       setupPlaceholder: "command -v node || install-node",
       desktop: "Desktop",
       desktopHelp:
@@ -1195,7 +1195,7 @@ const enSettings = {
       notConnected: "No saved account",
       catalogOnly: "{models} in the catalog",
       connect: "Add account",
-      managedOutside: "Account access managed outside OpenClaw",
+      managedOutside: "Account access managed outside Halo",
     },
     limits: {
       title: "Plan limits",
@@ -1251,7 +1251,7 @@ const enSettings = {
       sourceConfig: "Provider config",
       sourceExternal: "External CLI",
       sourceInherited: "Shared account",
-      sourceSaved: "Saved in OpenClaw",
+      sourceSaved: "Saved in Halo",
       nameManagedByConfig: "Name managed in configuration",
       renameAccount: "Rename",
       renameAccountFor: "Rename {account}",
@@ -1274,7 +1274,7 @@ const enSettings = {
       checkInconclusive:
         "API key saved, but the check didn’t finish. {reason} Use Test access to try again.",
       checkUnavailable:
-        "API key saved, but OpenClaw couldn’t check it. Use Test access to try again.",
+        "API key saved, but Halo couldn’t check it. Use Test access to try again.",
       authModeBlocked: "API key changes aren’t available with the current sign-in method.",
     },
     voice: {
@@ -1288,7 +1288,7 @@ const enSettings = {
     probe: {
       test: "Test access",
       testing: "Testing…",
-      unavailable: "Update OpenClaw to test provider access.",
+      unavailable: "Update Halo to test provider access.",
       latency: "Request round-trip: {ms} ms",
       status: {
         ok: "Access verified",
@@ -1311,7 +1311,7 @@ const enSettings = {
       actionFor: "Sign out of {account}?",
       title: "Sign out of {account}?",
       confirm:
-        "The saved sign-in for {provider} is removed from OpenClaw. You can add this account again later.",
+        "The saved sign-in for {provider} is removed from Halo. You can add this account again later.",
       loggingOut: "Signing out…",
       done: "Signed out",
       deviceAction: "Sign out on this device",
@@ -1322,7 +1322,7 @@ const enSettings = {
       actionFor: "{action}: {account}",
       title: "{action}?",
       confirm:
-        "OpenClaw asks the provider to revoke its access for {account}, then removes the saved sign-in from this Gateway. Other devices and agents that use this sign-in stop working. To remove it from this Gateway only, use Sign out on this device.",
+        "Halo asks the provider to revoke its access for {account}, then removes the saved sign-in from this Gateway. Other devices and agents that use this sign-in stop working. To remove it from this Gateway only, use Sign out on this device.",
       failed: "Couldn’t disconnect {account}",
       retry: "Try again",
       manage: "Manage connected apps",
@@ -1331,7 +1331,7 @@ const enSettings = {
       action: "Remove provider",
       title: "Remove {provider}?",
       config:
-        "This deletes the Gateway settings for {key}, including its configured model list. Saved accounts and credentials managed outside OpenClaw may still make the provider available. Models downloaded on the provider’s server are not deleted.",
+        "This deletes the Gateway settings for {key}, including its configured model list. Saved accounts and credentials managed outside Halo may still make the provider available. Models downloaded on the provider’s server are not deleted.",
       configNote: "Removed provider configuration for {key}.",
       configChanged: "The configuration changed. Review the provider and confirm removal again.",
       accessAction: "Remove saved access",
@@ -1406,7 +1406,7 @@ const enSettings = {
     installedAgents: {
       title: "Installed agents",
       description:
-        "Coding apps on the computer running OpenClaw. Each app manages its own account and permissions. Enabling an app doesn’t sign you in.",
+        "Coding apps on the computer running Halo. Each app manages its own account and permissions. Enabling an app doesn’t sign you in.",
       status: {
         installed: "Installed",
         unverified: "Not verified",
@@ -1414,24 +1414,24 @@ const enSettings = {
         modelsAvailable: "Models available",
       },
       unverifiedHint:
-        "Check this app’s custom launch command on the computer running OpenClaw, then check again.",
+        "Check this app’s custom launch command on the computer running Halo, then check again.",
       notDetected:
-        "None found on the computer running OpenClaw. Supported apps: {names}. Install one, then check again.",
+        "None found on the computer running Halo. Supported apps: {names}. Install one, then check again.",
       disabledHint: "Enable this app to include its models in the picker.",
       signInHint:
-        "Open {name} on the computer running OpenClaw and check its sign-in, then check again.",
+        "Open {name} on the computer running Halo and check its sign-in, then check again.",
       signInCommandHint:
-        "Run {command} in a terminal on the computer running OpenClaw to sign in, then check again.",
+        "Run {command} in a terminal on the computer running Halo to sign in, then check again.",
       updateCommandHint:
-        "{name} could not list models. Update it with {command} in a terminal on the computer running OpenClaw, then check again.",
+        "{name} could not list models. Update it with {command} in a terminal on the computer running Halo, then check again.",
       discoveryHint:
-        "Open {name} on the computer running OpenClaw and check its access and sign-in, then check again.",
+        "Open {name} on the computer running Halo and check its access and sign-in, then check again.",
       toggle: "Use {name}",
       signIn: "Sign in to {name}",
       check: "Check again",
       checking: "Checking…",
       empty: "No supported coding apps yet.",
-      note: "Update installed agents from the OpenClaw app",
+      note: "Update installed agents from the Halo app",
       enabled: "{name} is enabled.",
       sessionExpired:
         "This setup session ended. Close this dialog and check the installed agent status.",
@@ -1441,7 +1441,7 @@ const enSettings = {
       adminRequired: "You can view Models, but only admins can change them.",
     },
     notes: {
-      defaultModel: "Update defaults from the OpenClaw app",
+      defaultModel: "Update defaults from the Halo app",
     },
   },
   updates: {
@@ -1474,7 +1474,7 @@ const enSettings = {
       installKind: "Install type",
       policyTitle: "Update policy",
       channel: "Release channel",
-      channelDescription: "Choose which OpenClaw release track this Gateway follows.",
+      channelDescription: "Choose which Halo release track this Gateway follows.",
       checkForUpdates: "Check for updates",
       checkForUpdatesDescription: "Periodically check for new versions and show update notices.",
       automaticUpdates: "Automatic updates",
@@ -1562,7 +1562,7 @@ const enSettings = {
   },
   configPage: {
     deviceSettings: {
-      appOnly: "These settings are only available inside the OpenClaw app.",
+      appOnly: "These settings are only available inside the Halo app.",
       loading: "Loading app settings…",
       intro: "App behavior and capabilities on this Mac.",
       introIos: "App behavior and capabilities on this device.",
@@ -1579,18 +1579,18 @@ const enSettings = {
       showDockIcon: "Show Dock icon",
       iconStyle: "Dock icon",
       iconStyleHint:
-        "Original uses your Mac’s icon style. Other designs follow light/dark mode while OpenClaw runs.",
+        "Original uses your Mac’s icon style. Other designs follow light/dark mode while Halo runs.",
       showDockIconHint:
-        "Keep OpenClaw visible in the Dock. When off, windows still show the Dock icon while open.",
+        "Keep Halo visible in the Dock. When off, windows still show the Dock icon while open.",
       iconAnimations: "Icon animations",
       iconAnimationsHint: "Enable idle blinks and wiggles on the menu bar icon.",
       launchAtLogin: "Launch at login",
       launchAtLoginUnavailable:
         "Launch at login requires a bundled app without an active app profile.",
-      keepGatewayRunning: "Keep OpenClaw running when the app is closed",
+      keepGatewayRunning: "Keep Halo running when the app is closed",
       keepGatewayRunningHint:
-        "Runs the Gateway as a background service so channels and automations keep working after you quit OpenClaw.",
-      keepGatewayRunningFailed: "Couldn’t change whether OpenClaw stays running. Try again.",
+        "Runs the Gateway as a background service so channels and automations keep working after you quit Halo.",
+      keepGatewayRunningFailed: "Couldn’t change whether Halo stays running. Try again.",
       quickChat: "Quick chat enabled",
       quickChatHint:
         "Show a floating composer for quick messages, summoned with a global shortcut.",
@@ -1603,9 +1603,9 @@ const enSettings = {
       camera: "Allow camera",
       cameraHint: "Allow the agent to capture a photo or short video via the built-in camera.",
       keepAwake: "Keep awake",
-      keepAwakeHint: "Keep the screen awake while OpenClaw is active.",
+      keepAwakeHint: "Keep the screen awake while Halo is active.",
       keepAwakeComputerHint:
-        "Prevent idle sleep while OpenClaw is running. Manual sleep and locking remain available.",
+        "Prevent idle sleep while Halo is running. Manual sleep and locking remain available.",
       healthSummary: "Health summaries",
       healthSummaryHint: "Allow the agent to request a health summary from this device.",
       device: "Device",
@@ -1634,7 +1634,7 @@ const enSettings = {
       },
       unattendedDesktop: "Keep computer awake",
       unattendedDesktopHint:
-        "Keep this Mac awake between jobs while it is connected and hosting. Manual lock and logout are still respected; OpenClaw never unlocks the Mac.",
+        "Keep this Mac awake between jobs while it is connected and hosting. Manual lock and logout are still respected; Halo never unlocks the Mac.",
       desktopAvailability: "Desktop availability",
       desktopStates: {
         locked: "Locked",
@@ -1653,14 +1653,14 @@ const enSettings = {
       chromeExtensionNotInstalled: "Not installed",
       chromeExtensionUnknown: "Status unavailable",
       chromeExtensionEnableHint:
-        "The extension is installed but not enabled. Open Chrome and approve or enable OpenClaw.",
+        "The extension is installed but not enabled. Open Chrome and approve or enable Halo.",
       chromeExtensionStatusUnsupported:
-        "Automatic installation checks require an updated Mac app. Open Chrome to check whether OpenClaw is installed and enabled.",
+        "Automatic installation checks require an updated Mac app. Open Chrome to check whether Halo is installed and enabled.",
       chromeExtensionStatusFailed:
-        "Couldn’t check whether Chrome is installed. You can still run setup or refresh status. Make sure the OpenClaw app and CLI are up to date.",
+        "Couldn’t check whether Chrome is installed. You can still run setup or refresh status. Make sure the Halo app and CLI are up to date.",
       chromeExtensionSetup: "Set up Chrome on this device",
       chromeExtensionHint:
-        "Prepare the OpenClaw extension on this device, then approve it in Chrome. This does not install on a remote Gateway.",
+        "Prepare the Halo extension on this device, then approve it in Chrome. This does not install on a remote Gateway.",
       chromeExtensionPreparing: "Working on this device…",
       chromeExtensionRefresh: "Refresh setup status",
       chromeExtensionVerify: "Verify connection",
@@ -1668,7 +1668,7 @@ const enSettings = {
       chromeExtensionTabsHint:
         "A connected extension does not mean eligible tabs are available. Check tabs on this device and browser profile in the browser tools; an empty list is different from a disconnected extension.",
       chromeExtensionFailed:
-        "Couldn’t finish setup. Check the OpenClaw CLI on this device with openclaw browser extension setup, then try again.",
+        "Couldn’t finish setup. Check the Halo CLI on this device with openclaw browser extension setup, then try again.",
       chromeExtensionPhases: {
         inspection_required: "Setup required on this device.",
         preparing: "Preparing Chrome on this device.",
@@ -1679,12 +1679,12 @@ const enSettings = {
       },
       chromeExtensionNextActions: {
         none: "",
-        install: "Choose Set up Chrome on this device to prepare Chrome for OpenClaw.",
+        install: "Choose Set up Chrome on this device to prepare Chrome for Halo.",
         open_chrome:
-          "Installation requested. Open or restart Chrome on this device and approve OpenClaw.",
-        approve_extension: "Approve OpenClaw in Chrome on this device, then verify the connection.",
+          "Installation requested. Open or restart Chrome on this device and approve Halo.",
+        approve_extension: "Approve Halo in Chrome on this device, then verify the connection.",
         install_from_store:
-          "Add OpenClaw from the Chrome Web Store on this device, then verify the connection.",
+          "Add Halo from the Chrome Web Store on this device, then verify the connection.",
         check_connection: "Choose Verify connection to check Chrome on this device.",
         repair_native_host: "Check the local CLI installation, then run setup again.",
         unsupported:
@@ -1695,10 +1695,10 @@ const enSettings = {
         "Copy cookies from a Chrome-family profile into an isolated managed profile.",
       importBrowserLogins: "Import browser logins…",
       cookieSync: "Cookie sync",
-      cookieSyncUnavailable: "Cookie sync requires remote mode with an external OpenClaw CLI.",
+      cookieSyncUnavailable: "Cookie sync requires remote mode with an external Halo CLI.",
       cookieSyncEnabled: "Sync cookies to the remote computer",
       cookieSyncHint:
-        "Continuously copy this Mac's logged-in cookies for the domains below into the remote OpenClaw browser profile. Off by default.",
+        "Continuously copy this Mac's logged-in cookies for the domains below into the remote Halo browser profile. Off by default.",
       domains: "Domains",
       domainsHint:
         "Cookies are only synced for these hostnames; an empty list means nothing is synced.",
@@ -1769,7 +1769,7 @@ const enSettings = {
       privacy: "Privacy",
       activePresence: "System-wide presence detection",
       activePresenceHint:
-        "OpenClaw activity identifies this Mac without extra permissions. Enable this to also detect activity in other apps. Shares only idle duration, never keys, pointer positions, app names, or window titles. Requires Accessibility.",
+        "Halo activity identifies this Mac without extra permissions. Enable this to also detect activity in other apps. Shares only idle duration, never keys, pointer positions, app names, or window titles. Requires Accessibility.",
     },
     deviceTalk: {
       wakeEnabled: "Voice wake",
@@ -1823,7 +1823,7 @@ const enSettings = {
         "Use compact JavaScript tool workflows. On selects Auto for evaluated models; Off disables the global default. Agent and per-model activation settings take precedence. Applies to future replies.",
       executor: "Code Mode executor",
       executorDescription:
-        "Node.js is for trusted code; its VM is not a security sandbox. QuickJS runs code in an isolated WebAssembly runtime. Calls through OpenClaw tools use the same permissions. Applies to future replies; agent overrides take precedence.",
+        "Node.js is for trusted code; its VM is not a security sandbox. QuickJS runs code in an isolated WebAssembly runtime. Calls through Halo tools use the same permissions. Applies to future replies; agent overrides take precedence.",
       executorNode: "Node.js (default)",
       executorQuickjs: "QuickJS (isolated)",
       toolSearch: "Tool Search",
@@ -1974,8 +1974,8 @@ const enSettings = {
       enable: "Enable notifications",
       openSystemSettings: "Open System Settings",
       blockedHint: "Allow notifications in this site’s browser permissions.",
-      nativeBlockedHint: "Allow OpenClaw in macOS System Settings > Notifications.",
-      iosInstallRequired: "On iPhone or iPad, use Share > Add to Home Screen, then open OpenClaw.",
+      nativeBlockedHint: "Allow Halo in macOS System Settings > Notifications.",
+      iosInstallRequired: "On iPhone or iPad, use Share > Add to Home Screen, then open Halo.",
       accountDefaults: "Account defaults",
       installedApp: "This browser or app",
       deliverDevice: "Deliver to this browser or app",
@@ -2028,7 +2028,7 @@ const enSettings = {
       chatAppsNoneHint: "Link a chat account to your profile to receive notifications there.",
       chatAppsLinkPrompt: "Link {entry} on {channel} to you?",
       chatAppsLinkPromptHint:
-        "This account is on the channel's direct-message allowlist. Linking lets OpenClaw recognize it as you.",
+        "This account is on the channel's direct-message allowlist. Linking lets Halo recognize it as you.",
       chatAppsLink: "Link",
       chatAppsDismiss: "Dismiss",
       inheritDetail: "Use account detail level",
@@ -2041,7 +2041,7 @@ const enSettings = {
         invalidToken: "Unsupported tweakcn token: {token}",
         missingToken: "tweakcn theme is missing required token: {token}",
       },
-      intro: "Choose how OpenClaw looks in this browser. Preferences stay here unless noted.",
+      intro: "Choose how Halo looks in this browser. Preferences stay here unless noted.",
       languageAndText: "Language and text",
       theme: "Theme",
       chooseTheme: "Choosing a different theme resets its fonts and accent colors.",
@@ -2176,8 +2176,8 @@ const enSettings = {
         "Enter a CSS width such as 960px, 82%, min(1280px, 82%), or calc(100% - 2rem).",
       showTaskProgress: "Show task progress cards",
       showTaskProgressHint: "Show task progress in chat Details and embedded composers.",
-      openLinksExternally: "Open links outside OpenClaw",
-      openLinksExternallyHint: "Use your browser instead of the OpenClaw built-in browser.",
+      openLinksExternally: "Open links outside Halo",
+      openLinksExternallyHint: "Use your browser instead of the Halo built-in browser.",
       collapseTaskProgress: "Collapse task progress by default on desktop",
       collapseTaskProgressHint: "On mobile, task progress always starts collapsed.",
     },
@@ -2321,7 +2321,7 @@ const enSettings = {
       afterDays: "Archive after (days)",
       afterDaysHint: "Days since the chat last changed. Changes apply without a Gateway restart.",
       backupHint:
-        "OpenClaw backups capture archived history with the database. Direct database copies also need the archive files. Missing or damaged archives require recovery from a backup.",
+        "Halo backups capture archived history with the database. Direct database copies also need the archive files. Missing or damaged archives require recovery from a backup.",
       advanced: "Advanced session settings",
       runNow: "Run now",
       runHint: "Start one maintenance batch using the saved, applied policy.",
@@ -2343,7 +2343,7 @@ const enSettings = {
       description:
         "Choose the plugin that stores and searches agent memory. Choosing another turns off the current one.",
       rowTitle: "Memory engine",
-      openClawMemory: "OpenClaw Memory",
+      openClawMemory: "Halo Memory",
       off: "Off",
       unavailable: "Unavailable",
       catalogUnavailable: "Reconnect to change the memory engine.",

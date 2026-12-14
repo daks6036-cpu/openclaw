@@ -1,5 +1,5 @@
-// The Access page (titled Remote access): who may reach this claw through
-// OpenClaw ID. Its People section lets the owner invite someone, approve or
+// The Access page (titled Remote access): who may reach this app through
+// Halo ID. Its People section lets the owner invite someone, approve or
 // deny their request, see who is
 // active and what they are running, and remove members. Every change is a
 // statement this browser's owner device signs and sends straight to the
@@ -286,7 +286,7 @@ export function PeoplePage(props: { host: AccessHost; params?: AccessParams }) {
       <header class="ocid-access__header">
         <h1 class="plugin-page-title">Remote access</h1>
         <p class="ocid-access__hint">
-          Who can reach this claw from other devices through OpenClaw ID. Devices paired with this
+          Who can reach this app from other devices through Halo ID. Devices paired with this
           Gateway are in Settings → Devices.
         </p>
       </header>
@@ -297,7 +297,7 @@ export function PeoplePage(props: { host: AccessHost; params?: AccessParams }) {
             when={current().status.state !== "off"}
             fallback={
               <p class="ocid-access__empty">
-                OpenClaw ID is off. Turn it on in Settings → Labs, then sign in from the account
+                Halo ID is off. Turn it on in Settings → Labs, then sign in from the account
                 menu.
               </p>
             }

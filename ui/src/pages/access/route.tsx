@@ -4,7 +4,7 @@ import type { SolidRouteProps } from "../../app-route-types.tsx";
 import type { ApplicationContext } from "../../app/context.ts";
 import { accessParamsFromSearch, type AccessParams } from "./access-location.ts";
 
-// The page exists only while OpenClaw ID is on; its people and status come from the Gateway.
+// The page exists only while Halo ID is on; its people and status come from the Gateway.
 export const page = definePage({
   ...routePageSpec("access"),
   loaderDeps: (context: ApplicationContext, location) =>

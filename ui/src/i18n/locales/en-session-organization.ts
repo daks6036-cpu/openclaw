@@ -18,7 +18,7 @@ const enSessionOrganization = {
       "owner-mismatch": "owned elsewhere",
       busy: "live run or cleanup active",
       "foreign-lock": "foreign Git lock",
-      "snapshot-failed": "OpenClaw could not create a safety snapshot",
+      "snapshot-failed": "Halo could not create a safety snapshot",
       "cleanup-failed": "cleanup failed",
     },
     draftCleanupFailed: en.sessionsView.draftCleanupFailed,
@@ -51,11 +51,11 @@ const enSessionOrganization = {
     deleteAllArchived: "Delete all archived…",
     deleteAllArchivedTitle: "Delete {count} archived sessions?",
     deleteArchivedListMissing:
-      "OpenClaw couldn’t load the list of archived sessions, so it didn’t delete any. To try again, choose Delete all archived in Filters.",
+      "Halo couldn’t load the list of archived sessions, so it didn’t delete any. To try again, choose Delete all archived in Filters.",
     deleteArchivedListStalled:
-      "OpenClaw couldn’t load the next page of archived sessions, so it didn’t delete any. To try again, choose Delete all archived in Filters.",
+      "Halo couldn’t load the next page of archived sessions, so it didn’t delete any. To try again, choose Delete all archived in Filters.",
     deleteArchivedListIncomplete:
-      "OpenClaw couldn’t list every archived session, so it didn’t delete any. To try again, choose Delete all archived in Filters.",
+      "Halo couldn’t list every archived session, so it didn’t delete any. To try again, choose Delete all archived in Filters.",
     archivedOnlyTooltip: sharedSessions.archivedOnlyTooltip,
     minutesPlaceholder: "min",
     searchPlaceholder: "Search sessions…",
@@ -262,7 +262,7 @@ const enSessionOrganization = {
     moveSessionTitle: sharedSessions.moveSessionTitle,
     moveSessionDescription: "Choose where “{session}” should continue.",
     moveSessionNoReplayWarning:
-      "OpenClaw safely reconciles the current workspace before moving. Active work is never replayed.",
+      "Halo safely reconciles the current workspace before moving. Active work is never replayed.",
     moveSessionActiveRunWarning:
       "The active reply will be interrupted. Partial output is not replayed on the destination.",
     moveSessionAction: "Move session",
@@ -335,11 +335,11 @@ const enSessionOrganization = {
     permissionReason: "Restore access to the worktree’s files before retrying.",
     retryCleanup: "Retry cleanup",
     confirmRetryCleanup:
-      "{reason}\n\nOpenClaw deletes this worktree only after saving a safety snapshot.",
+      "{reason}\n\nHalo deletes this worktree only after saving a safety snapshot.",
     willRetryAfter: "Will retry after {time}",
     restore: "Restore",
     confirmDeleteCheckout: "Snapshot and delete this worktree?",
-    confirmDeleteBody: "OpenClaw saves a safety snapshot first.",
+    confirmDeleteBody: "Halo saves a safety snapshot first.",
     confirmForceDeleteTitle: "Delete without a snapshot?",
     confirmForceDelete: "Snapshot failed: {error}\n\nUncommitted changes are lost.",
   },

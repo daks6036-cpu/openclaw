@@ -1,4 +1,4 @@
-// Response shapes of the OpenClaw ID Gateway methods (openclawId.*) the Control UI reads.
+// Response shapes of the Halo ID Gateway methods (openclawId.*) the Control UI reads.
 import type {
   MemberDeviceApprover,
   MemberRole,
@@ -28,7 +28,7 @@ export type OpenClawIdStatusResult = {
     hostname?: string;
     rootPub?: string;
   };
-  /** How this browser reaches the Gateway: direct loopback, the OpenClaw ID tunnel, or neither. */
+  /** How this browser reaches the Gateway: direct loopback, the Halo ID tunnel, or neither. */
   channel: "local_operator" | "tunnel" | null;
   /**
    * Whether this connection may turn on remote access: the loopback operator, an admin with
@@ -38,7 +38,7 @@ export type OpenClawIdStatusResult = {
   /** The publication at Discovery, for a personal admin who is not an owner. */
   publication?: OpenClawIdPublication;
   /**
-   * How this connection signs in with OpenClaw ID: the loopback popup, the device grant
+   * How this connection signs in with Halo ID: the loopback popup, the device grant
    * (a verified personal sign-in such as Tailscale), or not at all.
    */
   accountSignIn: "popup" | "device" | null;
@@ -151,7 +151,7 @@ export type OpenClawIdOwnerDevice = {
   cert: SignedStatement<"OwnerDeviceCert">;
 };
 
-/** The signed-in OpenClaw ID account the Control UI holds (`openclawId.authority` account_complete). */
+/** The signed-in Halo ID account the Control UI holds (`openclawId.authority` account_complete). */
 export type OpenClawIdSignedIn = {
   sub: string;
   email: string | null;

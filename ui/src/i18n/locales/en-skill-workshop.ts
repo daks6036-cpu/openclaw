@@ -13,7 +13,7 @@ const enSkillWorkshop = {
       needsAdmin: "An admin can turn it on from Plugins.",
       pluginsDisabled:
         "Plugins are turned off on this Gateway. Ask an admin to turn them on to use Skill Workshop.",
-      missing: "Skill Workshop is not part of this OpenClaw install.",
+      missing: "Skill Workshop is not part of this Halo install.",
       failed: "Skill Workshop is turned on but did not load. Check Plugins for details.",
       reload: "Skill Workshop is on. Reload to open it.",
       enableFailed: "Couldn’t turn on Skill Workshop. Try again.",

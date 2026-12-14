@@ -8,7 +8,7 @@ export type RecoveryKitDetails = {
   kit: OpenClawIdKit;
   /** The claw's address, https://<hostname>. */
   hostname: string;
-  /** The signed-in OpenClaw ID account, when known. */
+  /** The signed-in Halo ID account, when known. */
   owner: string | null;
   createdAt: Date;
 };

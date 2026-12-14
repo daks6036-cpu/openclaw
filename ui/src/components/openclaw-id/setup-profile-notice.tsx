@@ -1,4 +1,4 @@
-// The note under Turn on remote access's steps when the admin's OpenClaw ID isn't linked to
+// The note under Turn on remote access's steps when the admin's Halo ID isn't linked to
 // their profile at commit. When the Gateway no longer holds this browser's sign-in, it offers
 // Link your profile: a device sign-in with `link`, the same fallback Settings → Profile uses
 // (lib/openclaw-id/link-profile.ts). A device sign-in links a first account only when its

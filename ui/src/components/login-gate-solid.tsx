@@ -15,7 +15,6 @@ import type { ThemeBranding, ThemeMascot } from "../../../packages/gateway-proto
 import { normalizeBasePath } from "../app-route-paths.ts";
 import { canReloadControlUiDocument } from "../app/document-reload-guard.ts";
 import { beginNativeWindowDrag } from "../app/native-window-drag.ts";
-import { controlUiPublicAssetPath } from "../app/public-assets.ts";
 import { hasEmbedderTransport, isRemoteControlUiIngress } from "../app/remote-ingress.ts";
 import { retryStaleChunkReloadWhenReachable } from "../app/stale-chunk-reload.ts";
 import { currentThemeBranding } from "../app/theme-branding.ts";
@@ -40,7 +39,6 @@ import { ReportIssueLink } from "./report-issue-link.tsx";
 import { ConnectCommand } from "./solid/connect-command.tsx";
 import { Icon, type IconName } from "./solid/icon.tsx";
 import { LazyViewError } from "./solid/lazy-view-error.tsx";
-import { ThemeBrandIcon } from "./theme-brand-icon.tsx";
 import "./tooltip.ts";
 
 registerEnglishCatalog(registerLoginEnglish);
@@ -571,8 +569,6 @@ function LoginGateContent(model: () => LoginGateProps, host: LoginGateElement): 
     await completion.catch(() => undefined);
   };
   const branding = () => model().branding ?? currentThemeBranding();
-  const brandIcon = () =>
-    model().branding?.brandIcon ?? (model().mascot === "none" ? "mark" : "claw");
   return (
     <div
       class="login-gate"
@@ -585,24 +581,12 @@ function LoginGateContent(model: () => LoginGateProps, host: LoginGateElement): 
       <openclaw-toast-host />
       <div class="login-gate__card" data-mode={feedback()?.placement ?? "form"}>
         <header class="login-gate__brand">
-          {brandIcon() === "claw" ? (
-            <img
-              class="login-gate__logo"
-              src={controlUiPublicAssetPath(
-                "favicon.svg",
-                normalizeBasePath(model().resourceBasePath),
-              )}
-              alt=""
-            />
-          ) : (
-            <span class="login-gate__logo login-gate__logo--neutral" aria-hidden="true">
-              {branding().brandIcon !== "claw" && branding().brandIcon !== "mark" ? (
-                <ThemeBrandIcon branding={branding()} aria-hidden="true" />
-              ) : (
-                <Icon name="mark" />
-              )}
+          <span class="login-gate__logo brand-halo" aria-hidden="true">
+            <span class="brand-halo__ring" />
+            <span class="brand-halo__orbit">
+              <i class="brand-halo__spark" />
             </span>
-          )}
+          </span>
           <span class="login-gate__brand-name">{branding().brandName}</span>
         </header>
         <Show

@@ -60,7 +60,7 @@ const enModelSetup = {
     prepare: {
       title: "Run a model locally",
       intro:
-        "Use a local model service or set up a private GGUF model on the computer running OpenClaw.",
+        "Use a local model service or set up a private GGUF model on the computer running Halo.",
       ollamaButton: "Check & set up",
       providerNotReady:
         "Couldn’t find a usable local model from {provider}. Review the setup result, then try again.",
@@ -74,7 +74,7 @@ const enModelSetup = {
       accessValueFor: "{provider} API key or token",
       accessValuePlaceholder: "Paste an API key or token",
       connectAndVerify: "Connect & verify",
-      verifyHint: "OpenClaw verifies a real model reply before marking the connection ready.",
+      verifyHint: "Halo verifies a real model reply before marking the connection ready.",
       required: "Choose a provider and enter an API key or token.",
     },
     success: {
@@ -89,7 +89,7 @@ const enModelSetup = {
     },
     utility: {
       role: "Setup & utility",
-      hint: "Helps set up OpenClaw and handles lightweight tasks. Other sessions need a primary model.",
+      hint: "Helps set up Halo and handles lightweight tasks. Other sessions need a primary model.",
       useSetup: "Use for setup",
       useUtility: "Use as utility",
       ready: "Setup & utility model ready",

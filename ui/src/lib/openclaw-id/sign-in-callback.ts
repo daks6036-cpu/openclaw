@@ -1,4 +1,4 @@
-// The OpenClaw ID sign-in popup lands here (<origin>/openclaw-id/callback). It
+// The Halo ID sign-in popup lands here (<origin>/openclaw-id/callback). It
 // hands the issuer's code and state to the Control UI tab that opened it by
 // writing them to this origin's localStorage under the state (the opener hears
 // a `storage` event and removes the entry; this works even when the issuer's

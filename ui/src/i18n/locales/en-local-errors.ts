@@ -21,10 +21,10 @@ const enLocalErrors = {
       "Couldn’t retrieve the VAPID public key. Check the Gateway connection and try enabling notifications again.",
     serviceWorkerTimeout: "Service worker not ready (timed out)",
     unavailable:
-      "Web Push is unavailable in this browser. On iPhone or iPad, add OpenClaw to the Home Screen and open the installed app.",
+      "Web Push is unavailable in this browser. On iPhone or iPad, add Halo to the Home Screen and open the installed app.",
     enableFirst: "Enable notifications before changing notification preferences.",
     vapidMismatch:
-      "This browser push subscription belongs to another Gateway. Open OpenClaw on this Gateway’s own address, or configure every mutually trusted Gateway behind this PWA with the same VAPID keypair.",
+      "This browser push subscription belongs to another Gateway. Open Halo on this Gateway’s own address, or configure every mutually trusted Gateway behind this PWA with the same VAPID keypair.",
     permission: "Notification permission {permission}",
   },
   nativeDeviceEditError: "Native settings returned an invalid edit result",

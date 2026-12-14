@@ -1,4 +1,4 @@
-// The OpenClaw ID account this Control UI origin is signed in with. On the claw's
+// The Halo ID account this Control UI origin is signed in with. On the claw's
 // own computer, sign-in is an OIDC authorization code flow with PKCE in a popup:
 // the Gateway builds the authorization URL and redeems the code (the issuer serves
 // no CORS), the popup returns to <origin>/openclaw-id/callback and hands the code
@@ -121,7 +121,7 @@ export function signOutOfOpenClawId(): void {
       showToast({
         severity: "warning",
         message:
-          "You are signed out here, but OpenClaw ID sign-out could not finish. Open OpenClaw ID to sign out there.",
+          "You are signed out here, but Halo ID sign-out could not finish. Open Halo ID to sign out there.",
       });
     }
   }
@@ -180,7 +180,7 @@ function centeredPopupFeatures(size: { width: number; height: number }): string 
 }
 
 /**
- * Signs in with OpenClaw ID in a popup. Call from a click so the popup is not
+ * Signs in with Halo ID in a popup. Call from a click so the popup is not
  * blocked: the window opens first and navigates once the Gateway returns the
  * authorization URL. Resolves with the account once the code is redeemed.
  */

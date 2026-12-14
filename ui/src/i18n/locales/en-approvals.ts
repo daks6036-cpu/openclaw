@@ -52,7 +52,7 @@ const enApprovals = {
     },
   },
   approvalPage: {
-    brandName: "OpenClaw",
+    brandName: "Halo",
     eyebrow: "Admin approval",
     loadingTitle: "Loading approval…",
     loadingDescription: "Checking the current approval state with the Gateway.",
@@ -98,7 +98,7 @@ const enApprovals = {
     actionsLabel: "Approval decisions",
     resolvingDecision: "Recording {decision}…",
     safeToClose: "You can close this page.",
-    openControlUi: "Open OpenClaw",
+    openControlUi: "Open Halo",
   },
   standingGrants: {
     title: "Standing grants",

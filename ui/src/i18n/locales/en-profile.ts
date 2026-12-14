@@ -41,23 +41,23 @@ const enProfile = {
       reconnect: "Reconnect to manage your channel accounts.",
     },
     openclawId: {
-      title: "OpenClaw ID",
+      title: "Halo ID",
       notLinked: "Not linked",
       notLinkedHelp:
-        "Link connects your OpenClaw ID when it uses the same verified email as this sign-in. Otherwise an owner invites it to your profile.",
+        "Link connects your Halo ID when it uses the same verified email as this sign-in. Otherwise an owner invites it to your profile.",
       unavailable: "Link over a personal sign-in, such as Tailscale",
-      loadFailed: "Couldn’t load your OpenClaw ID link.",
-      link: "Link OpenClaw ID",
+      loadFailed: "Couldn’t load your Halo ID link.",
+      link: "Link Halo ID",
       linkShort: "Link",
       unlink: "Unlink",
       ownerOf: "{email} · Owner of {claw}",
       linkedElsewhere:
-        "This OpenClaw ID is already linked to another profile. Unlink it from that profile first. If both profiles belong to you, an admin can merge them instead.",
+        "This Halo ID is already linked to another profile. Unlink it from that profile first. If both profiles belong to you, an admin can merge them instead.",
       approvalRequired:
-        "This OpenClaw ID can’t be linked here. Link works only when OpenClaw ID has verified its email and it’s the email you signed in with. An owner links it by inviting this OpenClaw ID to your profile and approving the request in People.",
+        "This Halo ID can’t be linked here. Link works only when Halo ID has verified its email and it’s the email you signed in with. An owner links it by inviting this Halo ID to your profile and approving the request in People.",
       profileLinked:
-        "This profile is already linked to an OpenClaw ID. Unlink it first to link another.",
-      failed: "Couldn’t update the OpenClaw ID link. Try again.",
+        "This profile is already linked to an Halo ID. Unlink it first to link another.",
+      failed: "Couldn’t update the Halo ID link. Try again.",
     },
     access: {
       title: "Your access",
@@ -98,7 +98,7 @@ const enProfile = {
       chooseAvatar: identity.chooseAvatar,
       processingAvatar: "Processing…",
       displayName: identity.displayName,
-      displayNameDescription: "Shown to other people using OpenClaw.",
+      displayNameDescription: "Shown to other people using Halo.",
       linkedEmails: identity.linkedEmails,
       linkedEmailsDescription:
         "Used for sign-in and profile linking. Commit credit can use a different address.",
@@ -127,11 +127,11 @@ const enProfile = {
         "Ask your administrator to supply co-author details through your sign-in proxy, or use supported GitHub sign-in.",
       ownerGitCoauthorDescription:
         "Requires GitHub-backed sign-in through Cloudflare Access or Tailscale Serve.",
-      prAttribution: "Add OpenClaw attribution to pull requests",
+      prAttribution: "Add Halo attribution to pull requests",
       prAttributionShort: "Appends this link to new pull requests:",
       prAttributionDescription:
         "Appends this link to new pull requests. Off by default and separate from Git co-author credit. Does not add work-session links.",
-      prAttributionLink: "🦞 Made with OpenClaw",
+      prAttributionLink: "🦞 Made with Halo",
       avatarErrors: {
         invalid: "Couldn’t process that image. Try another image.",
         sourceTooLarge: "Choose an image that is 10 MB or smaller.",

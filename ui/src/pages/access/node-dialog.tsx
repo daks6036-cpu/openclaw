@@ -91,7 +91,7 @@ function NodeDialogContent(props: NodeDialogProps) {
       </Show>
       <Show when={state() === "create"}>
         <p class="ocid-access__hint">
-          Connect a computer through OpenClaw ID. No Gateway token or Tailscale is needed.
+          Connect a computer through Halo ID. No Gateway token or Tailscale is needed.
         </p>
         <label class="stack">
           Node label
@@ -139,7 +139,7 @@ function NodeDialogContent(props: NodeDialogProps) {
                   when={made().commands}
                   fallback={
                     <p class="callout info">
-                      Configure the OpenClaw ID Discovery address on the Gateway to get a command.
+                      Configure the Halo ID Discovery address on the Gateway to get a command.
                     </p>
                   }
                 >
@@ -159,7 +159,7 @@ function NodeDialogContent(props: NodeDialogProps) {
                       >
                         Copy command
                       </button>
-                      <p class="ocid-access__hint">Already have OpenClaw installed?</p>
+                      <p class="ocid-access__hint">Already have Halo installed?</p>
                       <pre class="ocid-node-dialog__command">
                         <code>{commands().installedCommand}</code>
                       </pre>

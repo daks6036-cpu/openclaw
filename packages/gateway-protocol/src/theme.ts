@@ -124,12 +124,12 @@ export function resolveThemeBranding(
       >
     | undefined,
 ): ThemeBranding {
-  const mascot = source?.mascot ?? "claw";
+  const mascot = source?.mascot ?? "none";
   return {
     mascot,
-    brandName: source?.brandName ?? "OpenClaw",
-    brandIcon: source?.brandIcon ?? (mascot === "claw" ? "claw" : "mark"),
-    workingIndicator: source?.workingIndicator ?? (mascot === "claw" ? "claw" : "dots"),
+    brandName: source?.brandName ?? "Halo",
+    brandIcon: source?.brandIcon ?? "mark",
+    workingIndicator: source?.workingIndicator ?? "dots",
     lobsterdex: source?.lobsterdex ?? true,
     communityLinks: source?.communityLinks ?? true,
     workingPhrases: source?.workingPhrases,

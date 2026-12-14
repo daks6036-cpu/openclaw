@@ -1,4 +1,4 @@
-// The enabled feature's mounted lifetime. OpenClaw ID dialogs open only while it runs
+// The enabled feature's mounted lifetime. Halo ID dialogs open only while it runs
 // and close when it ends, so turning the Labs switch off retires them.
 let current: AbortController | undefined;
 

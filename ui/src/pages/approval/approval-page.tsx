@@ -23,7 +23,6 @@ import { GatewayRequestError } from "../../api/gateway-connect-errors.ts";
 import type { GatewayBrowserClient } from "../../api/gateway.ts";
 import type { ApplicationContext, ApplicationGatewaySnapshot } from "../../app/context.ts";
 import { readGatewayOperatorAccess } from "../../app/operator-access.ts";
-import { controlUiPublicAssetPath } from "../../app/public-assets.ts";
 import {
   GatewayMascot,
   GatewayWordmarkText,
@@ -647,11 +646,12 @@ export const ApprovalPage = defineSolidBridge<ApprovalPageProps>(
               </header>
             ) : (
               <header class="approval-page__brand">
-                <img
-                  class="approval-page__logo"
-                  src={controlUiPublicAssetPath("apple-touch-icon.png", context.resourceBasePath)}
-                  alt=""
-                />
+                <span class="approval-page__logo brand-halo" aria-hidden="true">
+                  <span class="brand-halo__ring" />
+                  <span class="brand-halo__orbit">
+                    <i class="brand-halo__spark" />
+                  </span>
+                </span>
                 <div>
                   <div class="approval-page__eyebrow">{t("approvalPage.eyebrow")}</div>
                   <div class="approval-page__brand-name">{t("approvalPage.brandName")}</div>

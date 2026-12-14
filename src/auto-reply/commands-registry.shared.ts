@@ -458,7 +458,7 @@ export function buildBuiltinChatCommands(
     ),
     definePathCommand(
       "mcp",
-      "Show or set OpenClaw MCP servers.",
+      "Show or set Halo MCP servers.",
       ["show", "get", "set", "unset"],
       "MCP server name",
       "JSON config for set",
@@ -492,7 +492,7 @@ export function buildBuiltinChatCommands(
       activeRunSafe: true,
       modelIndependent: "no-args",
     }),
-    defineBuiltinCommand("restart", "Restart OpenClaw.", "tools", "power", {
+    defineBuiltinCommand("restart", "Restart Halo.", "tools", "power", {
       modelIndependent: "no-args",
     }),
     defineBuiltinCommand("update", "Update OpenClaw and restart.", "tools", "power", {

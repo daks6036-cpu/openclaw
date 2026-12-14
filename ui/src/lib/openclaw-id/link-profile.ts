@@ -1,4 +1,4 @@
-// Link this connection's profile to an OpenClaw ID (OCF-510). When this browser still holds the
+// Link this connection's profile to an Halo ID (OCF-510). When this browser still holds the
 // account from a device sign-in, the Gateway links that one (OCF-530); otherwise, or when the
 // Gateway no longer recognizes it, a device sign-in with `link` proves the account first. The
 // dialog loads on demand.
